@@ -1,4 +1,4 @@
-Official statistics
+**Official statistics**
 
 Eurostat https://github.com/eurostat
 
@@ -8,7 +8,7 @@ Awesome list of statistical software packages useful for creating and accessing 
 
 Hand (2018) Statistical challenges of administrative and transaction data https://rss.onlinelibrary.wiley.com/doi/full/10.1111/rssa.12315
 
-Experimental Statistics
+**Experimental Statistics**
 
 Martin Beck, Florian Dumpert, Joerg Feuerhake (Dec 2018) Machine Learning in Official Statistics https://arxiv.org/pdf/1812.10422 (Laurent) shared with Louisa Nolan (@LouisaNolan ONS) - told her about ONS not responding at the time and told her ONS should  put similar summary information about their ML projects somewhere accessible (on the ONS Big Data GitHub repo)
 
