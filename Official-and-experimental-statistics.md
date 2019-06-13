@@ -59,3 +59,6 @@ Makhlysheva A., Yigzaw K.Y., Nordsletta A.T., Bellika J.G (2018) Workshop on pri
 Labor Dynamics Institute https://github.com/labordynamicsinstitute and https://www.ilr.cornell.edu/labor-dynamics-institute
 
 GESIS – Leibniz Institute for the Social Sciences https://github.com/gesiscss
+
+International Program in Survey and Data Science https://survey-data-science.net/
+https://survey-data-science.net/sites/default/files/kreuter_paderborn_13nov17.pdf
