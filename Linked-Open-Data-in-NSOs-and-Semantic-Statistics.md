@@ -108,3 +108,73 @@ NZ Linked Data for Interlinked Local Government http://www.algim.org.nz/globalas
 
 New Zealand Environmental Integrated Data Infrastructure report https://github.com/Swirrl/envdatapoc-report/blob/master/report.md (SWIRRL)
 
+***Italy***
+
+Presentations at the 2018 European Conference on Quality in Official Statistics (Q2018) https://www.q2018.pl/ 
+
+Links via session 23 https://www.q2018.pl/session-23/
+
+R. M. Aracri, A.M.Bianco, R. Radini, M.Scannapieco, L.Tosco (ISTAT), F. Croce, D.F. Savo, M. Lenzerini (Sapienza University of Rome) On the Experimental Usage of Ontology-based Data Management for the Italian Integrated System of Statistical Registers: Quality Issues https://www.dis.uniroma1.it/~savo/papers/q2018.pdf
+
+P.D. Falorsi, R. Radini, M. Scannapieco, L.Tosco (ISTAT) Modernizing Data Integration Systems at Istat https://www.q2018.pl/wp-content/uploads/Sessions/Session%2024/Piero%20Demetrio%20Falorsi/Session%2024_Piero%20Demetrio%20Falorsi.docx
+
+2017 R. Radini, M. Scannapieco, G.Garofalo The Italian Integrated System of Statistical Registers - On the Design of an Ontology-based Data Integration Architecture http://www.stat.go.jp/english/info/meetings/wiesbaden2016/pdf/2-06_ita_pap.pdf
+
+2016 M. Consalvi, G. Garofalo, C. Viviano The new role of the Business Register within the Integrated System of Registers 25th Meeting of the Wiesbaden Group on Business Registers http://www.stat.go.jp/english/info/meetings/wiesbaden2016/pdf/2-06_ita_pap.pdf
+
+Work on ontologies: intro page: https://www.istat.it/en/methods-and-tools/ontologies Available ontologies: https://www.istat.it/en/ontology
+
+Ontology on people and households (CPV_AP-IT),  the Italian application profile that describes people, their place of residence, their place of birth and households Date of Issue: 22 June 2018
+
+The GSIM-SUM ontology is the Istat profiling version of the GSIM ontology, the OWL representation of the Generic Statistic Information Model developed by UNECE Date of Issue: 22 June 2018
+
+DAF ontologies https://github.com/perma-id/w3id.org/tree/master/italia
+
+***Ireland***
+
+Geohive: a collaboration of Ordnance Survey Ireland (OSi) and the ADAPT Centre for Digital Content Technology (Dublin universities)
+
+continuation of the modernisation of Ireland's SDI https://www.osi.ie/wp-content/uploads/2015/04/Prime2-V-2.pdf
+* ESRI stack for GIS technologies
+* Pubby used as linked data front end (with ESRI-based geo-mashup)
+
+Debruyne et al (2017) On the Construction for a Linked Data Platform for Ireland's Authoritative Geospatial Linked Data https://www.osi.ie/wp-content/uploads/2017/01/osi-eswc-2017-preprint.pdf
+
+Debruyne et al (2017) Ireland's Authoritative Geospatial Linked Data https://iswc2017.semanticweb.org/wp-content/uploads/papers/MainProceedings/162.pdf
+
+Debruyne et al (2016) A lightweight approach to explore, enrich and use data with a geospatial dimension with semantic web technologies https://www.researchgate.net/publication/317051339_A_lightweight_approach_to_explore_enrich_and_use_data_with_a_geospatial_dimension_with_semantic_web_technologies
+
+Atul Nautiyal (2016) Serving Ireland's Geospatial as Linked Data on the web http://www.irlogi.ie/wp-content/uploads/2016/11/TCD_Atul_irlogi.pdf (slides) and https://www.osi.ie/wp-content/uploads/2017/01/osi-iswc-2016.pdf (paper)
+
+Pat Kenny: Providing geospatial information as Linked Open Data 
+https://www.slideshare.net/OrdnanceSurveyIreland/providing-geospatial-information-as-linked-open-data
+
+Geohive ontologies:
+* http://ontologies.geohive.ie/osi/index.html
+* http://ontologies.geohive.ie/osiprov/index.html
+
+Geohive linked data:
+* http://data.geohive.ie/ and https://old.datahub.io/dataset/geohive
+
+Data example: 
+* http://data.geohive.ie/page/county/2AE19629144F13A3E055000000000001 
+* http://data.geohive.ie/pathpage/geo:hasGeometry/county/2AE19629144F13A3E055000000000001
+
+Ireland Census data CSO
+* documentation describing the triplification/publishing process
+https://www.ruimtelijkeordening.be/Portals/108/docs/Onderzoek/Steunpunt_Ruimte_4_Monitoring%26Evaluatie_4.1.pdf pp172-198 (using geotriples to triplify shapefiles)
+* documentation describing how PID are managed/used 
+https://inspire.ec.europa.eu/sites/default/files/presentations/273_Presentation_ratio_16-9.pdf 
+https://github.com/IAAA-Lab/pid-ms
+
+GeoTriples: https://github.com/LinkedEOData/GeoTriples and https://github.com/big-data-europe/README/wiki/GeoTriples 
+* K. Kyzirakos, I. Vlachopoulos, D. Savva, S. Manegold, M. Koubarakis GeoTriples: a Tool for Publishing Geospatial Data as RDF Graphs Using R2RML Mappings http://ceur-ws.org/Vol-1272/paper_117.pdf and (long version) http://event.cwi.nl/terracognita2014/terra2014_3.pdf
+
+***Flemish Government***
+
+OSLO validator work
+* https://hub.docker.com/r/informatievlaanderen/oslo-shacl-validator/
+* https://data.vlaanderen.be/shacl-validator/
+* https://github.com/Informatievlaanderen/OSLO-Validator
+* https://www.slideshare.net/RafBuyle/semic-2018-oslotoolsv20
+* https://joinup.ec.europa.eu/sites/default/files/inline-files/SC508%20D03.02%20Webinar%202018-01-26%20v1.1_0.pdf
