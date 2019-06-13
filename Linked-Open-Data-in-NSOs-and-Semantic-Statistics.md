@@ -36,12 +36,18 @@ INSPIRE What-if workshop http://inspire.ec.europa.eu/events/what-if-workshop Mar
 Valerie Dewaelheyns, Anuja Dangol & Therese Steenberghen (2013?) Workflow for linked (open) data publication of spatial indicators
 In https://www.ruimtelijkeordening.be/Portals/108/docs/Onderzoek/Steunpunt_Ruimte_4_Monitoring%26Evaluatie_4.1.pdf   pp. 149-215
 
+SDI.Next: Linked Spatial Data in Europe – March 12th, 2019
+http://www.pilod.nl/wiki/SDI.Next:_Linked_Spatial_Data_in_Europe_%E2%80%93_March_12th,_2019
+
+Adlan, C.A. (2018) Linked Spatial Data: beyond the linked open data cloud https://webapps.itc.utwente.nl/librarywww/papers_2018/msc/gfm/adlan.pdf
+
+Noh Teamrat Tewolde (2014) Evaluating a Semantic Approach to Address Data Interoperability https://repository.up.ac.za/bitstream/handle/2263/46272/Tewolde_Evaluating_2015.pdf Masters of Science thesis
+
 **Statistical Linked Data**
 
 ***Best Practices***
 
 W3C SDWWG and IG - see information above
-
 
 Ongoing work on Statistical Data on the Web Best Practices (2018) https://github.com/w3c/sdw/tree/gh-pages/stats-bp 
 * Work plan and milestones (tentative) https://github.com/w3c/sdw/blob/gh-pages/stats-bp/work-plan.md
@@ -56,7 +62,7 @@ OpenGovIntelligence Workshop at NTTS2017 presentations of the "Hands-on Workshop
 
 OpenCube Evangelos Kalampokis,  Bill Roberts,  Areti Karamanou,  Efthimios Tambouris,  Konstantinos Tarabanis (2015) Challenges on Developing Tools for Exploiting Linked Open Data Cubes  http://ceur-ws.org/Vol-1551/article-07.pdf and http://semstats.org/2015/content/challenges-on-developing-tools-for-exploiting-linked-open-data-cubes/slideshow.pdf
 
-***Data Diocumentation Initiative***
+***Data Documentation Initiative***
 DDI Alliance Moving Forward Project (DDI4) https://ddi-alliance.atlassian.net/wiki/spaces/DDI4/pages/491703/Moving+Forward+Project+DDI4
 Sprints https://ddi-alliance.atlassian.net/wiki/spaces/DDI4/pages/55377937/Sprints Work on RDF version of DDI standards
 
@@ -86,11 +92,30 @@ UN SDGs: Joined-up Data Standards Unlocking the power of data for sustainable de
 via http://www.dataversity.net/ontology-has-big-part-to-play-in-united-nations-sustainable-development-goals-project/
 * A Common Approach for developing SDG integrated indicators (2015)  https://unstats.un.org/unsd/post-2015/activities/egm-on-indicator-framework/docs/Common%20approach%20for%20developing%20SDG%20Integrated%20indicators.pdf
 
-***Europe, Eurostats, ESSNet***
+**Countries**
+
+***Europe, Eurostat, ESSNet***
 
 ESS Workshop on  dissemination of official statistics as open data 18-19 January 2017 (Malta) organised by the ESS.VIP DIGICOM project  documents: https://ec.europa.eu/eurostat/cros/group-content/11410/cros_document_en
 
-**Countries**
+DIME (Directors of Methodology) https://ec.europa.eu/eurostat/cros/content/dime-directors-methodology_en (LOD discussed in several meetings: 2017, 2018 ...)
+* ESS roadmap  on LOD (Linked Open Data) – state of play  https://ec.europa.eu/eurostat/cros/system/files/item_05_linked_open_data.docx 
+* DIME/ITDG Plenary February 2017 
+  * Item 2 Draft ESS strategy Linked Open Data https://ec.europa.eu/eurostat/cros/system/files/item_2_draft_ess_strategy_lod.docx
+  * Item 2- Annex 1: A joint framework for action on linked open data at ESS level https://ec.europa.eu/eurostat/cros/system/files/item_2_-_annex_1proposal_lod_ess_framework.docx 
+
+Eurostat Statistical Training Programme http://ec.europa.eu/eurostat/web/european-statistical-system/training-programme-estp 
+
+Linked Open Statistics project https://ec.europa.eu/eurostat/cros/content/essnet-documents_en
+* Webinar https://www.facebook.com/newsegov/videos/758473811173169/?__tn__=-R (LOSD from 56 mn)
+* Linked Data server https://losd-data.staging.derilinx.com/ 
+* Doc: https://ec.europa.eu/eurostat/cros/system/files/los_-_d1-1-1_-_lod_platform_-_draft.pdf
+Deirdre Lee - LOSD Publication - Vision and Use Cases https://ec.europa.eu/eurostat/cros/content/derilinx-losd-publication-vision-and-use-cases_en
+* Related repositories
+  * https://github.com/LOS-ESSnet and https://github.com/LOS-ESSnet/Paris-Hackathon/blob/master/index.md
+  * https://github.com/derilinx CKAN modules by company managing https://losd-data.staging.derilinx.com/
+  * https://github.com/SSP-Lab 
+
 
 ***UK***
  
@@ -99,6 +124,14 @@ ODI Fridays: Find, analyse and use government statistical data (2018) https://th
 * see trade data examples in https://github.com/Swirrl/table2qb and also https://git.floop.org.uk/ONS/DataReport/blob/master/family-scope/family-scope.ipynb 
 
 ONS Linked Statistical Data Pilot – Final Report (Version 2, 2016) https://gss.civilservice.gov.uk/wp-content/uploads/2013/02/Ian-Coady-report.pdf *older, mainly interesting for the list of issues* 
+* ONS Geography Linked Data site http://statistics.data.gov.uk/ and vocabs http://statistics.data.gov.uk/vocabularies 
+
+UK House Price Index (Epimorphics)
+* Intro: http://landregistry.data.gov.uk/app/ukhpi and https://www.epimorphics.com/uk-house-price-index-ukhpi/
+* Data API: http://landregistry.data.gov.uk/data/hpi and http://landregistry.data.gov.uk/api-config 
+* Ontology: https://github.com/epimorphics/lr-data-conversion
+* SPARQL endpoint: http://landregistry.data.gov.uk/app/qonsole 
+Methodology: https://www.ons.gov.uk/economy/inflationandpriceindices/qmis/housepriceindexhpiqmi
 
 UKGovLD (to 2014) https://twitter.com/ukgovld?lang=en and https://groups.google.com/forum/#!forum/ukgovld
 
@@ -174,6 +207,8 @@ https://github.com/IAAA-Lab/pid-ms
 GeoTriples: https://github.com/LinkedEOData/GeoTriples and https://github.com/big-data-europe/README/wiki/GeoTriples 
 * K. Kyzirakos, I. Vlachopoulos, D. Savva, S. Manegold, M. Koubarakis GeoTriples: a Tool for Publishing Geospatial Data as RDF Graphs Using R2RML Mappings http://ceur-ws.org/Vol-1272/paper_117.pdf and (long version) http://event.cwi.nl/terracognita2014/terra2014_3.pdf
 
+Linked Data Publishing for data.gov.ie: Seminars, Methods and Tools https://data.gov.ie/blog/apublishingfordata-gov-ieseminarsmethodsandtools-christophedebruyneanddeclanosullivanadaptcentretcd-
+
 ***Flemish Government***
 
 OSLO validator work
@@ -182,3 +217,26 @@ OSLO validator work
 * https://github.com/Informatievlaanderen/OSLO-Validator
 * https://www.slideshare.net/RafBuyle/semic-2018-oslotoolsv20
 * https://joinup.ec.europa.eu/sites/default/files/inline-files/SC508%20D03.02%20Webinar%202018-01-26%20v1.1_0.pdf
+
+***Switzerland (spatial data, coordinated service delivery)***
+
+* https://www.geo.admin.ch/en/geo-services/geo-services/linkeddata.html
+* https://www.societybyte.swiss/2018/10/27/the-linked-data-service-of-the-federal-spatial-data-infrastructure/
+
+***Finland***
+Tuuli Pihlajamaa, Daniel Davis, Eero Hietanen, Essi Kaukonen, Kai Koistinen, Jennika Leino, Sanna-Mari Pohjolainen and Rina Tammisto
+Integration of Geographies and Areal Classifications as Linked Open Data - IGALOD (abstract, INSPIRE 2018) 
+https://inspire.ec.europa.eu/events/conferences/inspire_2018/submissions/17.html
+
+Kaukonen Essi, Daniel Davis, Leino Jennika, Pasila Aura, Räikkönen Toni, GSIM implementation at Statistics Finland
+https://www.unece.org/fileadmin/DAM/stats/documents/ece/ces/ge.58/2018/mtg1/Finland_KAUKONEN_Paper.pdf
+UNECE ModernStats World Workshop - Theme (i) Where to begin with standards based modernisation
+
+Kaukonen Essi, Tammisto Rina, Pihlajamaa Tuuli Pihlajamaa, Davis Daniel, Leino Jennika. 
+Towards connecting geospatial information and statistical standards in statistical production: two cases from Statistics Finland. Joint UNECE/UN-GGIM Workshop on Integrating Geospatial and Statistical Standards 2017. https://statswiki.unece.org/pages/viewpage.action?pageId=151453739&preview=/129178137/141951145/Towards%20connecting%20geospatial%20information%20and%20statistical%20standards_Statistics%20Finland.docx 
+or https://www.unece.org/fileadmin/DAM/stats/documents/ece/ces/ge.58/2017/mtg3/Towards_connecting_geospatial_information_and_statistical_standards_Statistics_Finland.pdf
+slides: https://www.unece.org/fileadmin/DAM/stats/documents/ece/ces/ge.58/2017/mtg3/S2_TAMMISTO_KAUKONEN_Towards_connecting_geospatial_information_and_statistical_standards_07112017.pdf 
+
+Tuuli Pihlajamaa Piloting unique identifiers for geospatial data Nordic Forum for Geography and Statistics / 30.-31. May 2017 http://inspire.ec.europa.eu/events/conferences/inspire_2016/pdfs/2016_workshops/26%20MONDAY_WORKSHOPS_H1_16.00-18.30______3_FI_URI_pilot_Pihlajamaa.pdf
+or http://www.efgs.info/wp-content/uploads/conferences/nfgs/2017/Unique_identifiers_pilot_Pihlajamaa_new.pptx 
+
