@@ -1,3 +1,5 @@
+_Greater focus on Open Data + Analytics and also on Ux - User-centric design_
+
 **Service Innovation Labs**
 
 Australia's Digital Transformation Agency https://github.com/govau
