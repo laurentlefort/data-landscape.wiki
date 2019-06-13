@@ -130,6 +130,10 @@ The GSIM-SUM ontology is the Istat profiling version of the GSIM ontology, the O
 
 DAF ontologies https://github.com/perma-id/w3id.org/tree/master/italia
 
+Banca d’Italia’s Active Statistical Metainformation System　(work on statistical information model, VTL)　
+* Luigi Bellomarini Towards intelligent data insights in central banks: challenges and opportunities for declarative languages https://www.slideshare.net/DataDrivenInnovation/towards-intelligent-data-insights-in-central-banks-challenges-and-opportunities-for-declarative-languages-luigi-bellomarini 　
+* Statistical Data and Concept Representation The Banca d’Italia’s Active Statistical Metainformation System, Modelling Levels in the Statistical Information System of Bank of Italy, The “Matrix” Model: unified model for statistical representation and proces sing, Vincenzo Del Vecchio, Fabio Di Giovanni et al  https://www.bancaditalia.it/statistiche/raccolta-dati/sistema-informativo-statistico/index.html
+
 ***Ireland***
 
 Geohive: a collaboration of Ordnance Survey Ireland (OSi) and the ADAPT Centre for Digital Content Technology (Dublin universities)
