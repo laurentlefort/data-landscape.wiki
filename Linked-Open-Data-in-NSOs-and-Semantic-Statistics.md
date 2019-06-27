@@ -133,6 +133,9 @@ UK House Price Index (Epimorphics)
 * SPARQL endpoint: http://landregistry.data.gov.uk/app/qonsole 
 Methodology: https://www.ons.gov.uk/economy/inflationandpriceindices/qmis/housepriceindexhpiqmi
 
+Leigh Dodds (2014) Technical Architecture for Office of National Statistics Website
+https://github.com/ONSdigital/prototype-frontend/blob/master/docs/technical-architecture.md _Technical notes for ONS prototype_
+
 UKGovLD (to 2014) https://twitter.com/ukgovld?lang=en and https://groups.google.com/forum/#!forum/ukgovld
 
 ***New Zealand***
