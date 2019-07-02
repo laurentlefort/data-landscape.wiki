@@ -16,38 +16,12 @@ W3C Dataset Exchange WG Charter: http://www.w3.org/2017/dxwg/charter Main page: 
 * Phil Archer (2017) The Dataset Exchange WG & Future Prospects for W3C/RDA Collaboration http://www.w3.org/2017/Talks/0614-phila-rda/#(1) and https://www.w3.org/blog/2017/05/why-were-launching-the-dataset-exchange-wg/ 
 * Smart Descriptions & Smarter Vocabularies (SDSVoc) W3C workshop https://www.w3.org/2016/11/sdsvoc/report
 
-**Geospatial Linked Data**
-
-W3C SDWWG Spatial Data on the Web W3C Spatial Data on the Web on GitHub (both groups)  https://github.com/w3c/sdw
-
-* Interest Group (active) https://www.w3.org/2017/sdwig/
-* Working Group (closed) https://www.w3.org/2015/spatial/wiki/Main_Page 
-* Best Practices W3C Working Group Note 28 September 2017 https://www.w3.org/TR/sdw-bp/
-* Activities of the WG (Jeremy tandy) https://lists.w3.org/Archives/Public/public-sdw-wg/2017May/att-0203/sdw-bp-overview-ogc-tc-webinar_may2017_i.compressed.pdf 
-* EU Joint Research Centre (JRC) Spatial Data on the Web tools and guidance for data providers November 2017 https://ies-svn.jrc.ec.europa.eu/attachments/download/2178/DOC-7_ELISE_D2.1.1_Spatial_Data_on_the_Web_tools_and_guidance_for_data_providers_v1.0.pdf
-
-INSPIRE What-if workshop http://inspire.ec.europa.eu/events/what-if-workshop March 2017
-* key takeaways https://www.wetransform.to/news/2017/03/30/key-takeaways-from-inspire-what-if-ogc/ 
-* to be continued ... http://inspire.ec.europa.eu/events/inspire-what-if-sessions-2017-conference 
-* OneGeology Linked Open Data Workshop report http://www.onegeology.org/docs/meetings/OneGeology-Linked-Open-Data-Workshop-report-austria-240517.pdf
-
-2014 W3C workshop Linking Geospatial Data https://www.w3.org/2014/03/lgd/report
-
-Valerie Dewaelheyns, Anuja Dangol & Therese Steenberghen (2013?) Workflow for linked (open) data publication of spatial indicators
-In https://www.ruimtelijkeordening.be/Portals/108/docs/Onderzoek/Steunpunt_Ruimte_4_Monitoring%26Evaluatie_4.1.pdf   pp. 149-215
-
-SDI.Next: Linked Spatial Data in Europe – March 12th, 2019
-http://www.pilod.nl/wiki/SDI.Next:_Linked_Spatial_Data_in_Europe_%E2%80%93_March_12th,_2019
-
-Adlan, C.A. (2018) Linked Spatial Data: beyond the linked open data cloud https://webapps.itc.utwente.nl/librarywww/papers_2018/msc/gfm/adlan.pdf
-
-Noh Teamrat Tewolde (2014) Evaluating a Semantic Approach to Address Data Interoperability https://repository.up.ac.za/bitstream/handle/2263/46272/Tewolde_Evaluating_2015.pdf Masters of Science thesis
 
 **Statistical Linked Data**
 
 ***Best Practices***
 
-W3C SDWWG and IG - see information above
+W3C SDWWG and IG - see information in Linked Geospatial Data page
 
 Ongoing work on Statistical Data on the Web Best Practices (2018) https://github.com/w3c/sdw/tree/gh-pages/stats-bp 
 * Work plan and milestones (tentative) https://github.com/w3c/sdw/blob/gh-pages/stats-bp/work-plan.md
@@ -68,13 +42,9 @@ Sprints https://ddi-alliance.atlassian.net/wiki/spaces/DDI4/pages/55377937/Sprin
 
 Linked Statistics community of practice https://github.com/linked-statistics
 
-***UN (UN-GGIM, UNECE)***
+***UN (UNECE)***
 
-UN-GGIM / UNECE Workshop on Integrating Geospatial and Statistical Standards, Stockholm, Sweden, November, 2017 https://statswiki.unece.org/pages/viewpage.action?pageId=151453739 
-* Report: https://www.unece.org/index.php?id=45404
-* 4th Joint UN-GGIM: Europe - ESS - UNECE Meeting http://un-ggim-europe.org/content/joint-un-ggim-europe-%E2%80%93-ess-unece-meeting-integration-statistical-and-geospatial-information#overlay-context=content/meetings
-* Proposal for a OGC Statistical Domain Working Group http://un-ggim-europe.org/sites/default/files/Item12-UN-GGIM%20-%20OGC%20Standards%20-%20Coady.pdf#overlay-context=content/joint-un-ggim-europe-%25E2%2580%2593-ess-unece-meeting-integration-statistical-and-geospatial-information
-* Fifth Plenary Meeting of UN-GGIM: Europe http://un-ggim-europe.org/content/fifth-plenary-meeting-un-ggim-europe
+UN-GGIM work in Linked Geospatial data page
 
 UNECE High Level Group on Modernising Statistics especially the work on Linked Open Metadata 
 2016-2017 (and before) High-Level Group for the Modernisation of Official Statistics http://www1.unece.org/stat/platform/display/hlgbas/2016+Workshop+on+the+Modernisation+of+Official+Statistics e.g. the Next Generation Data Management report and  Linked Open Metadata presentation.
@@ -174,33 +144,7 @@ Banca d’Italia’s Active Statistical Metainformation System　(work on statis
 
 ***Ireland***
 
-Geohive: a collaboration of Ordnance Survey Ireland (OSi) and the ADAPT Centre for Digital Content Technology (Dublin universities)
-
-continuation of the modernisation of Ireland's SDI https://www.osi.ie/wp-content/uploads/2015/04/Prime2-V-2.pdf
-* ESRI stack for GIS technologies
-* Pubby used as linked data front end (with ESRI-based geo-mashup)
-
-Debruyne et al (2017) On the Construction for a Linked Data Platform for Ireland's Authoritative Geospatial Linked Data https://www.osi.ie/wp-content/uploads/2017/01/osi-eswc-2017-preprint.pdf
-
-Debruyne et al (2017) Ireland's Authoritative Geospatial Linked Data https://iswc2017.semanticweb.org/wp-content/uploads/papers/MainProceedings/162.pdf
-
-Debruyne et al (2016) A lightweight approach to explore, enrich and use data with a geospatial dimension with semantic web technologies https://www.researchgate.net/publication/317051339_A_lightweight_approach_to_explore_enrich_and_use_data_with_a_geospatial_dimension_with_semantic_web_technologies
-
-Atul Nautiyal (2016) Serving Ireland's Geospatial as Linked Data on the web http://www.irlogi.ie/wp-content/uploads/2016/11/TCD_Atul_irlogi.pdf (slides) and https://www.osi.ie/wp-content/uploads/2017/01/osi-iswc-2016.pdf (paper)
-
-Pat Kenny: Providing geospatial information as Linked Open Data 
-https://www.slideshare.net/OrdnanceSurveyIreland/providing-geospatial-information-as-linked-open-data
-
-Geohive ontologies:
-* http://ontologies.geohive.ie/osi/index.html
-* http://ontologies.geohive.ie/osiprov/index.html
-
-Geohive linked data:
-* http://data.geohive.ie/ and https://old.datahub.io/dataset/geohive
-
-Data example: 
-* http://data.geohive.ie/page/county/2AE19629144F13A3E055000000000001 
-* http://data.geohive.ie/pathpage/geo:hasGeometry/county/2AE19629144F13A3E055000000000001
+_GeoHive work moved to Linked Geospatial Data page_
 
 Ireland Census data CSO
 * documentation describing the triplification/publishing process
@@ -222,26 +166,4 @@ OSLO validator work
 * https://github.com/Informatievlaanderen/OSLO-Validator
 * https://www.slideshare.net/RafBuyle/semic-2018-oslotoolsv20
 * https://joinup.ec.europa.eu/sites/default/files/inline-files/SC508%20D03.02%20Webinar%202018-01-26%20v1.1_0.pdf
-
-***Switzerland (spatial data, coordinated service delivery)***
-
-* https://www.geo.admin.ch/en/geo-services/geo-services/linkeddata.html
-* https://www.societybyte.swiss/2018/10/27/the-linked-data-service-of-the-federal-spatial-data-infrastructure/
-
-***Finland***
-Tuuli Pihlajamaa, Daniel Davis, Eero Hietanen, Essi Kaukonen, Kai Koistinen, Jennika Leino, Sanna-Mari Pohjolainen and Rina Tammisto
-Integration of Geographies and Areal Classifications as Linked Open Data - IGALOD (abstract, INSPIRE 2018) 
-https://inspire.ec.europa.eu/events/conferences/inspire_2018/submissions/17.html
-
-Kaukonen Essi, Daniel Davis, Leino Jennika, Pasila Aura, Räikkönen Toni, GSIM implementation at Statistics Finland
-https://www.unece.org/fileadmin/DAM/stats/documents/ece/ces/ge.58/2018/mtg1/Finland_KAUKONEN_Paper.pdf
-UNECE ModernStats World Workshop - Theme (i) Where to begin with standards based modernisation
-
-Kaukonen Essi, Tammisto Rina, Pihlajamaa Tuuli Pihlajamaa, Davis Daniel, Leino Jennika. 
-Towards connecting geospatial information and statistical standards in statistical production: two cases from Statistics Finland. Joint UNECE/UN-GGIM Workshop on Integrating Geospatial and Statistical Standards 2017. https://statswiki.unece.org/pages/viewpage.action?pageId=151453739&preview=/129178137/141951145/Towards%20connecting%20geospatial%20information%20and%20statistical%20standards_Statistics%20Finland.docx 
-or https://www.unece.org/fileadmin/DAM/stats/documents/ece/ces/ge.58/2017/mtg3/Towards_connecting_geospatial_information_and_statistical_standards_Statistics_Finland.pdf
-slides: https://www.unece.org/fileadmin/DAM/stats/documents/ece/ces/ge.58/2017/mtg3/S2_TAMMISTO_KAUKONEN_Towards_connecting_geospatial_information_and_statistical_standards_07112017.pdf 
-
-Tuuli Pihlajamaa Piloting unique identifiers for geospatial data Nordic Forum for Geography and Statistics / 30.-31. May 2017 http://inspire.ec.europa.eu/events/conferences/inspire_2016/pdfs/2016_workshops/26%20MONDAY_WORKSHOPS_H1_16.00-18.30______3_FI_URI_pilot_Pihlajamaa.pdf
-or http://www.efgs.info/wp-content/uploads/conferences/nfgs/2017/Unique_identifiers_pilot_Pihlajamaa_new.pptx 
 
