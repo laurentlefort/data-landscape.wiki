@@ -56,6 +56,7 @@ Ayrea, M., McCollumb, V., Watersc, W., Samsond, P., Currod, A., Nettlea, R., Pas
 OGC Agriculture DWG https://www.opengeospatial.org/projects/groups/agriculturedwg
 * co-chairs: Karel Charvat and Liping Di
 * Agriculture DWG Report – 111th OGC Technical Committee https://www.plan4all.eu/2019/07/agriculture-dwg-report-111th-ogc-technical-committee/
+* Karel's talk http://www.euxdat.eu/2018/06/05/ogc-precision-agriculture-pilot/
 
 Interest Group on Agricultural Data (IGAD) Pre-Meeting P14 At Helsinki, Finland October 22, 2019 http://www.wirelessinfo.cz/wp-content/uploads/2019/09/Interest-Group-in-Agricultural-Data-IGAD-Pre-Meeting-P14-Agenda.pdf 
 
