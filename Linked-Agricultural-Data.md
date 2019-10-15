@@ -45,8 +45,7 @@ https://www.iof2020.eu/about/deliverables
 
 Ayrea, M., McCollumb, V., Watersc, W., Samsond, P., Currod, A., Nettlea, R., Paschena, J., Kinga, B. and Reichelta, N., 2018. Exploring the value proposition of digital technologies in smart farming: an approach co-designed by agricultural advisors. In 13th European IFSA Symposium, Farming systems: facing uncertainties and enhancing opportunities, 1-5 July 2018   http://ifsa.boku.ac.at/cms/fileadmin/Proceeding2018/Theme4_Ayre.pdf 
 
-## Older stuff 
-
+## Ontologies, Semantic Web applications to Ag
 ### Standards and other collaborative activities
 
 OGC Agriculture DWG https://www.opengeospatial.org/projects/groups/agriculturedwg
@@ -58,6 +57,8 @@ Interest Group on Agricultural Data (IGAD) Pre-Meeting P14 At Helsinki, Finland 
 GODAN A Global Data Ecosystem for Agriculture and Food https://www.godan.info/sites/default/files/documents/Godan_Global_Data_Ecosystem_Publication_lowres.pdf
 
 FAO Agrovoc, CIARD (check status)
+
+AgriSemantics, GACS https://agrisemantics.org/ and https://github.com/agrisemantics
 
 Future Farm (links broken) 
 * Deliverable 4.1.1. Machine Readable Encoding for Definitions of Agricultural Crop Production and Farm Management Standards
@@ -85,6 +86,8 @@ Janssen, S.J., Porter, C.H., Moore, A.D., Athanasiadis, I.N., Foster, I., Jones,
 
 ### Product footprinting 
 
+**Intersection of Ag and Food/Supply chain sub-domains**
+
 _Bonsai_
 
 BONSAI – Big Open Network for Sustainability Assessment Information https://bonsai.uno/ 
@@ -96,9 +99,12 @@ Ghose, Agneta; Hose, Katja; Lissandrini, Matteo; and Pedersen, Bo Weidema. An op
 Contact: Katja Hose https://twitter.com/hosekatja?lang=en and http://people.cs.aau.dk/~khose/About_me.html and M. Lissandrini https://twitter.com/kuzeko http://people.cs.aau.dk/~matteo/
 Center for Data-Intensive Systems (Daisy): https://www.daisy.aau.dk/ and https://twitter.com/daisyaaudk?lang=en
 
-
 _FoodOn_ 
 
 Dooley, D.M., Griffiths, E.J., Gosal, G.S., Buttigieg, P.L., Hoehndorf, R., Lange, M.C., Schriml, L.M., Brinkman, F.S. and Hsiao, W.W., 2018. FoodOn: a harmonized food ontology to increase global food traceability, quality control and data integration. npj Science of Food, 2(1), p.23. https://www.nature.com/articles/s41538-018-0032-6
 
+_AgriFood (ICT-AGRI2 project)_
+
+Brewster, C., 2017. The landscape of agrifood data standards: From ontologies to messages. In EFITA WCCA 2017 Conference.
+http://www.cbrewster.com/papers/Brewster_EFITA17.pdf
 
