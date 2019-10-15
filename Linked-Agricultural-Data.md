@@ -4,8 +4,9 @@ Agriculture Meteorology Ontology (SSN XG)
 http://www.w3.org/2005/Incubator/ssn/wiki/Agriculture_Meteorology_Sensor_Network and XG
 report
 
-Gaire, R., Lefort, L., Compton, M., Falzon, G., Lamb, D., & Taylor, K. (2013). Demonstration: Semantic Web Enabled Smart Farm with GSN. In International Semantic Web Conference (Posters & Demos) (pp. 41-44) http://ceur-ws.org/Vol-1035/iswc2013_demo_11.pdf
-Gaire, R., Lefort, L., Compton, M., Falzon, G., Lamb, D. W., & Taylor, K. (2013) Semantic web enabled smart farming. In Proceedings of the 1st International Workshop on Semantic Machine Learning and Linked Open Data (SML2OD) for Agricultural and Environmental Informatics, ISWC .https://www.researchgate.net/publication/255704548_Semantic_Web_Enabled_Smart_Farming
+Smart Farm project (2013)
+* Gaire, R., Lefort, L., Compton, M., Falzon, G., Lamb, D., & Taylor, K. (2013). Demonstration: Semantic Web Enabled Smart Farm with GSN. In International Semantic Web Conference (Posters & Demos) (pp. 41-44) http://ceur-ws.org/Vol-1035/iswc2013_demo_11.pdf
+* Gaire, R., Lefort, L., Compton, M., Falzon, G., Lamb, D. W., & Taylor, K. (2013) Semantic web enabled smart farming. In Proceedings of the 1st International Workshop on Semantic Machine Learning and Linked Open Data (SML2OD) for Agricultural and Environmental Informatics, ISWC .https://www.researchgate.net/publication/255704548_Semantic_Web_Enabled_Smart_Farming
 
 ## Big Data in Agriculture
 
@@ -48,11 +49,29 @@ Ayrea, M., McCollumb, V., Watersc, W., Samsond, P., Currod, A., Nettlea, R., Pas
 
 ### Standards
 
+OGC Agriculture DWG https://www.opengeospatial.org/projects/groups/agriculturedwg
+* co-chairs: Karel Charvat and Liping Di
+* Agriculture DWG Report – 111th OGC Technical Committee https://www.plan4all.eu/2019/07/agriculture-dwg-report-111th-ogc-technical-committee/
+
+FAO Agrovoc, CIARD (check status)
+
 Future Farm (links broken) 
 * Deliverable 4.1.1. Machine Readable Encoding for Definitions of Agricultural Crop Production and Farm Management Standards
 * Deliverable 3.6 Revision: Final Specification of system architecture
 
 ### Ontologies
+
+* Ag ontologies portal at LIRMM http://agroportal.lirmm.fr/
+* Work by Catherine Roussey and colleagues at irstea.fr 
+* Plan4All project https://www.plan4all.eu/
+** FOODIE https://github.com/FOODIE-cloud/ontology
+* RDA Interest group on AG data https://rd-alliance.org/groups/agriculture-data-interest-group-igad.html
+
+Jonquet, C., Toulet, A., Arnaud, E., Aubin, S., Yeumo, E.D., Emonet, V., Graybeal, J., Laporte, M.A., Musen, M.A., Pesce, V. and Larmande, P., 2018. AgroPortal: A vocabulary and ontology repository for agronomy. Computers and Electronics in Agriculture, 144, pp.126-143.
+https://www.sciencedirect.com/science/article/pii/S0168169916309541
+
+Sophie Aubin, Pierre Bisquert, Patrice Buche, Juliette Dibie, Liliana Ibanescu, Clement Jonquet, Catherine Roussey (2019) 
+Recent progresses in data and knowledge integration for decision support in agri-food chains https://hal.archives-ouvertes.fr/hal-02284538/
 
 
 
