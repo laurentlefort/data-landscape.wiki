@@ -113,6 +113,11 @@ _AgriFood (ICT-AGRI2 project)_
 Brewster, C., 2017. The landscape of agrifood data standards: From ontologies to messages. In EFITA WCCA 2017 Conference.
 http://www.cbrewster.com/papers/Brewster_EFITA17.pdf
 
+## For Official Statistics
+
+Janssen, S., Andersen, E., Athanasiadis, I.N. and van Ittersum, M.K., 2009. A database for integrated assessment of European agricultural systems. Environmental Science & Policy, 12(5), pp.573-587.
+http://www.athanasiadis.info/assets/pdf/esp2009.pdf
+
 ## For farmers
 
 User Centered Ontology for Sri Lankan Agriculture Domain http://webe2.scem.uws.edu.au/oms/agricultureOntology.php
