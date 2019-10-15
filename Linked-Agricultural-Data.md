@@ -128,7 +128,7 @@ User Centered Ontology for Sri Lankan Agriculture Domain http://webe2.scem.uws.e
 ### Gaps (what to look for)
 
 * between the bio/environmental side and the precision agriculture side (e.g. ISOBUS: ISO standards for Ag equipment)
-* between the plant and animal sub-domains
+* between the plant and animal sub-domains (importance of diversification for farm sustainability see [Project Uniseco](https://uniseco-project.eu/))
 * between operational decision-making (precision Ag = smart farm) and statistical (e.g. FADN) levels
 * see also Smart Farming report (plus references) for coupling sensor data to decision-making tools
 
