@@ -7,6 +7,11 @@ report
 Smart Farm project (2013)
 * Gaire, R., Lefort, L., Compton, M., Falzon, G., Lamb, D., & Taylor, K. (2013). Demonstration: Semantic Web Enabled Smart Farm with GSN. In International Semantic Web Conference (Posters & Demos) (pp. 41-44) http://ceur-ws.org/Vol-1035/iswc2013_demo_11.pdf
 * Gaire, R., Lefort, L., Compton, M., Falzon, G., Lamb, D. W., & Taylor, K. (2013) Semantic web enabled smart farming. In Proceedings of the 1st International Workshop on Semantic Machine Learning and Linked Open Data (SML2OD) for Agricultural and Environmental Informatics, ISWC .https://www.researchgate.net/publication/255704548_Semantic_Web_Enabled_Smart_Farming
+* Taylor, K., Griffith, C., Lefort, L., Gaire, R., Compton, M., Wark, T., Lamb, D., Falzon, G. and Trotter, M., 2013. Farming the web of things. IEEE Intelligent Systems, 28(6), pp.12-19. https://www.researchgate.net/publication/258045067_Farming_the_Web_of_Things
+
+UNE work since then
+* https://www.une.edu.au/research/research-centres-institutes/smart-farm
+* Bahlo, C., Dahlhaus, P., Thompson, H. and Trotter, M., 2019. The role of interoperable data standards in precision livestock farming in extensive livestock systems: A review. Computers and electronics in agriculture, 156, pp.459-466. https://www.sciencedirect.com/science/article/pii/S0168169918312699
 
 ## Big Data in Agriculture
 
@@ -107,4 +112,17 @@ _AgriFood (ICT-AGRI2 project)_
 
 Brewster, C., 2017. The landscape of agrifood data standards: From ontologies to messages. In EFITA WCCA 2017 Conference.
 http://www.cbrewster.com/papers/Brewster_EFITA17.pdf
+
+## For farmers
+
+User Centered Ontology for Sri Lankan Agriculture Domain http://webe2.scem.uws.edu.au/oms/agricultureOntology.php
+
+### Gaps (what to look for)
+
+* see Smart Farming report (plus references) for coupling sensor data to decision-making tool
+* between the bio/environmental side and the precision agriculture side (impact of ISO standards for Ag equipment)
+* between the plant and animal sub-domains
+* between operational decision-making (precision Ag = smart farm) and statistical (e.g. FADN) levels
+
+
 
