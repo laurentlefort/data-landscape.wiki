@@ -47,11 +47,15 @@ Ayrea, M., McCollumb, V., Watersc, W., Samsond, P., Currod, A., Nettlea, R., Pas
 
 ## Older stuff 
 
-### Standards
+### Standards and other collaborative activities
 
 OGC Agriculture DWG https://www.opengeospatial.org/projects/groups/agriculturedwg
 * co-chairs: Karel Charvat and Liping Di
 * Agriculture DWG Report – 111th OGC Technical Committee https://www.plan4all.eu/2019/07/agriculture-dwg-report-111th-ogc-technical-committee/
+
+Interest Group on Agricultural Data (IGAD) Pre-Meeting P14 At Helsinki, Finland October 22, 2019 http://www.wirelessinfo.cz/wp-content/uploads/2019/09/Interest-Group-in-Agricultural-Data-IGAD-Pre-Meeting-P14-Agenda.pdf 
+
+GODAN A Global Data Ecosystem for Agriculture and Food https://www.godan.info/sites/default/files/documents/Godan_Global_Data_Ecosystem_Publication_lowres.pdf
 
 FAO Agrovoc, CIARD (check status)
 
@@ -63,9 +67,11 @@ Future Farm (links broken)
 
 * Ag ontologies portal at LIRMM http://agroportal.lirmm.fr/
 * Work by Catherine Roussey and colleagues at irstea.fr 
+* Agrovoc resources http://aims.fao.org/standards/agrovoc/linked-data 
 * Plan4All project https://www.plan4all.eu/
-** FOODIE https://github.com/FOODIE-cloud/ontology
-* RDA Interest group on AG data https://rd-alliance.org/groups/agriculture-data-interest-group-igad.html
+** FOODIE https://github.com/FOODIE-cloud/ontology _FOODIE Core Data Model is an extension of the INSPIRE model for "Agricultural and aquaculture facilities"_
+* RDA Interest group on AG data https://rd-alliance.org/groups/agriculture-data-interest-group-igad.html 
+* Adoption of RDA outputs by INRA (France) https://www.rd-alliance.org/data-standards-agriculture-inra-adoption-rda-outputs
 
 Jonquet, C., Toulet, A., Arnaud, E., Aubin, S., Yeumo, E.D., Emonet, V., Graybeal, J., Laporte, M.A., Musen, M.A., Pesce, V. and Larmande, P., 2018. AgroPortal: A vocabulary and ontology repository for agronomy. Computers and Electronics in Agriculture, 144, pp.126-143.
 https://www.sciencedirect.com/science/article/pii/S0168169916309541
@@ -73,5 +79,26 @@ https://www.sciencedirect.com/science/article/pii/S0168169916309541
 Sophie Aubin, Pierre Bisquert, Patrice Buche, Juliette Dibie, Liliana Ibanescu, Clement Jonquet, Catherine Roussey (2019) 
 Recent progresses in data and knowledge integration for decision support in agri-food chains https://hal.archives-ouvertes.fr/hal-02284538/
 
+Drury, B., Fernandes, R. and Moura, M.F., 2019. A survey of semantic web technology for agriculture. Information Processing in Agriculture. https://www.sciencedirect.com/science/article/pii/S2214317318302580
+
+Janssen, S.J., Porter, C.H., Moore, A.D., Athanasiadis, I.N., Foster, I., Jones, J.W. and Antle, J.M., 2017. Towards a new generation of agricultural system data, models and knowledge products: Information and communication technology. Agricultural systems, 155, pp.200-212 https://www.sciencedirect.com/science/article/pii/S2214317318302580 _Cited by 67 (scholar)_
+
+### Product footprinting 
+
+_Bonsai_
+
+BONSAI – Big Open Network for Sustainability Assessment Information https://bonsai.uno/ 
+https://github.com/BONSAMURAIS/bonsai 
+
+Best poster award ESWCC 2019 
+Ghose, Agneta; Hose, Katja; Lissandrini, Matteo; and Pedersen, Bo Weidema. An open source dataset and Ontology for product footprinting http://people.cs.aau.dk/~matteo/pdf/eswc19-bonsai.pdf and https://twitter.com/DaisyAAUdk/status/1136669339384500224
+
+Contact: Katja Hose https://twitter.com/hosekatja?lang=en and http://people.cs.aau.dk/~khose/About_me.html and M. Lissandrini https://twitter.com/kuzeko http://people.cs.aau.dk/~matteo/
+Center for Data-Intensive Systems (Daisy): https://www.daisy.aau.dk/ and https://twitter.com/daisyaaudk?lang=en
+
+
+_FoodOn_ 
+
+Dooley, D.M., Griffiths, E.J., Gosal, G.S., Buttigieg, P.L., Hoehndorf, R., Lange, M.C., Schriml, L.M., Brinkman, F.S. and Hsiao, W.W., 2018. FoodOn: a harmonized food ontology to increase global food traceability, quality control and data integration. npj Science of Food, 2(1), p.23. https://www.nature.com/articles/s41538-018-0032-6
 
 
