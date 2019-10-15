@@ -23,8 +23,9 @@ References:
 * Keogh, M., & Henry, M., 2016. The implications of digital agriculture and big data for Australian agriculture. Research Report, Australian Farm Institute, Sydney, Australia  https://www.crdc.com.au/sites/default/files/pdf/Big_Data_Report_web.pdf 
 
 Miller, N. J., Griffin, T. W., Bergold, J., Ciampitti, I. A., & Sharda, A., 2017. Farmers’ adoption path of precision agriculture technology. In Taylor, J. A., Cammarano, D., Prashar, A. & Hamilton, A. (Eds.) Proceedings of the 11th European Conference on Precision Agriculture. Advances in Animal Biosciences 8 (2) 708-712).
-Crossref, Google Scholar
-Robertson, M. J., Llewellyn, R. S., Mandel, R., Lawes, R., Bramley, R. G. V., Swift, L., et al., 2012. Adoption of variable rate technology in the Australian grains industry: status, issues and prospects. Precision Agriculture, 13, 181-199.
+https://www.researchgate.net/profile/Terry_Griffin3/publication/317287805_Farmers'_Adoption_Path_of_Precision_Agriculture_Technology/links/5ae125b0a6fdcc91399ec69d/Farmers-Adoption-Path-of-Precision-Agriculture-Technology.pdf
+
+Robertson, M. J., Llewellyn, R. S., Mandel, R., Lawes, R., Bramley, R. G. V., Swift, L., et al., 2012. Adoption of variable rate technology in the Australian grains industry: status, issues and prospects. Precision Agriculture, 13, 181-199. https://www.researchgate.net/profile/Rick_Llewellyn/publication/227326347_Adoption_of_variable_rate_fertiliser_application_in_the_Australian_grains_industry_Status_issues_and_prospects/links/0a85e53967bd15dcff000000/Adoption-of-variable-rate-fertiliser-application-in-the-Australian-grains-industry-Status-issues-and-prospects.pdf
 
 Trindall, J., Rainbow, R., & Leonard, E., 2018. Enabling digital agriculture in Australia. Farm Policy Journal, 15 (1), 1-6.
 * Paper: http://farminstitute.org.au/LiteratureRetrieve.aspx?ID=162386
@@ -36,8 +37,6 @@ Fleming, Aysha, et al. "Is big data for big farming or for everyone? Perceptions
 https://www.researchgate.net/publication/324572717_Is_big_data_for_big_farming_or_for_everyone_Perceptions_in_the_Australian_grains_industry 
 
 Leanne Wiseman, Jay Sanderson, Airong Zhang, Emma Jakku, Farmers and their data: An examination of farmers’ reluctance to share their data through the lens of the laws impacting smart farming, NJAS - Wageningen Journal of Life Sciences, 2019,   https://doi.org/10.1016/j.njas.2019.04.007  
-
-Goldstein, A., Raphaeli, O., Fink, L., Hetzroni, A. and Ravid, G., 2019. A Framework for Evaluating Agricultural Ontologies. arXiv preprint arXiv:1906.10450. https://arxiv.org/ftp/arxiv/papers/1906/1906.10450.pdf 
 
 Big Data, Trust and Collaboration: Exploring the socio-technical enabling conditions for big data in the grains industry June 2016 CSIRO Report number: EP164134 
 https://www.researchgate.net/publication/308365576_Big_Data_Trust_and_Collaboration_Exploring_the_socio-technical_enabling_conditions_for_big_data_in_the_grains_industry 
@@ -66,9 +65,10 @@ FAO Agrovoc, CIARD (check status)
 
 AgriSemantics, GACS https://agrisemantics.org/ and https://github.com/agrisemantics
 
-Future Farm (links broken) 
+Future Farm (links to original project web site broken) 
 * Deliverable 4.1.1. Machine Readable Encoding for Definitions of Agricultural Crop Production and Farm Management Standards
 * Deliverable 3.6 Revision: Final Specification of system architecture
+* https://www.researchgate.net/project/The-European-FutureFarm-project
 
 ### Ontologies
 
@@ -89,6 +89,8 @@ Recent progresses in data and knowledge integration for decision support in agri
 Drury, B., Fernandes, R. and Moura, M.F., 2019. A survey of semantic web technology for agriculture. Information Processing in Agriculture. https://www.sciencedirect.com/science/article/pii/S2214317318302580
 
 Janssen, S.J., Porter, C.H., Moore, A.D., Athanasiadis, I.N., Foster, I., Jones, J.W. and Antle, J.M., 2017. Towards a new generation of agricultural system data, models and knowledge products: Information and communication technology. Agricultural systems, 155, pp.200-212 https://www.sciencedirect.com/science/article/pii/S2214317318302580 _Cited by 67 (scholar)_
+
+Goldstein, A., Raphaeli, O., Fink, L., Hetzroni, A. and Ravid, G., 2019. A Framework for Evaluating Agricultural Ontologies. arXiv preprint arXiv:1906.10450. https://arxiv.org/ftp/arxiv/papers/1906/1906.10450.pdf 
 
 ### Product footprinting 
 
@@ -112,8 +114,8 @@ Dooley, D.M., Griffiths, E.J., Gosal, G.S., Buttigieg, P.L., Hoehndorf, R., Lang
 _AgriFood (ICT-AGRI2 project)_
 
 Brewster, C., 2017. The landscape of agrifood data standards: From ontologies to messages. In EFITA WCCA 2017 Conference.
-http://www.cbrewster.com/papers/Brewster_EFITA17.pdf
-
+http://www.cbrewster.com/papers/Brewster_EFITA17.pdf and https://www.slideshare.net/christopherbrewster/the-landscape-of-agrifood-data-standards-from-ontologies-to-messages
+* Summary/review (Jan 2018): http://aims.fao.org/activity/blog/agrovoc-and-other-community-agreements-agrifood-related-sectors
 ## For Official Statistics
 
 Janssen, S., Andersen, E., Athanasiadis, I.N. and van Ittersum, M.K., 2009. A database for integrated assessment of European agricultural systems. Environmental Science & Policy, 12(5), pp.573-587.
@@ -125,10 +127,9 @@ User Centered Ontology for Sri Lankan Agriculture Domain http://webe2.scem.uws.e
 
 ### Gaps (what to look for)
 
-* see Smart Farming report (plus references) for coupling sensor data to decision-making tool
-* between the bio/environmental side and the precision agriculture side (impact of ISO standards for Ag equipment)
+* between the bio/environmental side and the precision agriculture side (e.g. ISOBUS: ISO standards for Ag equipment)
 * between the plant and animal sub-domains
 * between operational decision-making (precision Ag = smart farm) and statistical (e.g. FADN) levels
-
+* see also Smart Farming report (plus references) for coupling sensor data to decision-making tools
 
 
