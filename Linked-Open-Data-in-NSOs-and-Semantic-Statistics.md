@@ -77,10 +77,15 @@ DIME (Directors of Methodology) https://ec.europa.eu/eurostat/cros/content/dime-
 Eurostat Statistical Training Programme http://ec.europa.eu/eurostat/web/european-statistical-system/training-programme-estp 
 
 Linked Open Statistics project https://ec.europa.eu/eurostat/cros/content/essnet-documents_en
+* Final workshop (Sofia, May 2019) https://ec.europa.eu/eurostat/cros/content/2019-05-27-essnet-final-event_en
 * Webinar https://www.facebook.com/newsegov/videos/758473811173169/?__tn__=-R (LOSD from 56 mn)
 * Linked Data server https://losd-data.staging.derilinx.com/ 
 * Doc: https://ec.europa.eu/eurostat/cros/system/files/los_-_d1-1-1_-_lod_platform_-_draft.pdf
-Deirdre Lee - LOSD Publication - Vision and Use Cases https://ec.europa.eu/eurostat/cros/content/derilinx-losd-publication-vision-and-use-cases_en
+
+Linked Data Publishing for data.gov.ie: Seminars, Methods and Tools https://data.gov.ie/blog/apublishingfordata-gov-ieseminarsmethodsandtools-christophedebruyneanddeclanosullivanadaptcentretcd-
+
+Deirdre Lee - LOSD Publication - Vision and Use Cases https://ec.europa.eu/eurostat/cros/content/derilinx-losd-publication-vision-and-use-cases_en 
+
 * Related repositories
   * https://github.com/LOS-ESSnet and https://github.com/LOS-ESSnet/Paris-Hackathon/blob/master/index.md
   * https://github.com/derilinx CKAN modules by company managing https://losd-data.staging.derilinx.com/
