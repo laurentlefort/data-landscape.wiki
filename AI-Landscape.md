@@ -76,10 +76,6 @@ http://www.aies-conference.com/wp-content/papers/main/AIES-19_paper_188.pdf
 
 ## Other references
 
-Thomas H. Davenport  (2018) **From analytics to artificial intelligence ** https://www.tandfonline.com/doi/full/10.1080/2573234X.2018.1543535
-
-Sylvestre Huet (2019) Le rêve de Diderot à l’époque du Big Data http://huet.blog.lemonde.fr/2019/01/31/le-reve-de-diderot-a-lepoque-du-big-data/ _In French_
-
 Tutt, A. 2016. ‘An FDA for algorithms?’ Administrative Law Review 69: 83–123. https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2747994 
 
 cited by
