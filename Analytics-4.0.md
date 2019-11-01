@@ -10,6 +10,9 @@ Sylvestre Huet (2019) Le rêve de Diderot à l’époque du Big Data http://huet
 
 ### Evaluation, comparison
 
+(2018) The AEGIS Evaluation Framework
+https://www.aegis-bigdata.eu/the-aegis-evaluation-framework/
+
 Lněnička, M., 2015. AHP model for the big data analytics platform selection. Acta Informatica Pragensia, 4(2), pp.108-121 https://aip.vse.cz/pdfs/aip/2015/02/01.pdf
 
 Lnenicka, M. and Komarkova, J., 2018. Big and open linked data analytics ecosystem: Theoretical background and essential elements. Government Information Quarterly.
