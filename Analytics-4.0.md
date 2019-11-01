@@ -1,3 +1,4 @@
+### Analytics 4.0 services
 
 Thomas H. Davenport  (2018) From analytics to artificial intelligence https://www.tandfonline.com/doi/full/10.1080/2573234X.2018.1543535 _Analytics 4.0_
 
@@ -6,3 +7,11 @@ Thomas H. Davenport  (2018) From analytics to artificial intelligence https://ww
 Marcus Karlsson (2019) Developing services based on Artificial Intelligence http://www.diva-portal.org/smash/get/diva2:1330990/FULLTEXT01.pdf
 
 Sylvestre Huet (2019) Le rêve de Diderot à l’époque du Big Data http://huet.blog.lemonde.fr/2019/01/31/le-reve-de-diderot-a-lepoque-du-big-data/ _In French_
+
+### Evaluation, comparison
+
+Lněnička, M., 2015. AHP model for the big data analytics platform selection. Acta Informatica Pragensia, 4(2), pp.108-121 https://aip.vse.cz/pdfs/aip/2015/02/01.pdf
+
+Lnenicka, M. and Komarkova, J., 2018. Big and open linked data analytics ecosystem: Theoretical background and essential elements. Government Information Quarterly.
+https://www.sciencedirect.com/science/article/pii/S0740624X18302545
+
