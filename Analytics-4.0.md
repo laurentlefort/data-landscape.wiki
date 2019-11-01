@@ -16,7 +16,9 @@ Browne, O., O'Reilly, P., Hutchinson, M. and Krdzavac, N.B., 2019. Distributed d
 Lněnička, M., 2015. AHP model for the big data analytics platform selection. Acta Informatica Pragensia, 4(2), pp.108-121 https://aip.vse.cz/pdfs/aip/2015/02/01.pdf
 
 Lnenicka, M. and Komarkova, J., 2018. Big and open linked data analytics ecosystem: Theoretical background and essential elements. Government Information Quarterly.
-https://www.sciencedirect.com/science/article/pii/S0740624X18302545
+https://www.researchgate.net/publication/329124948_Big_and_open_linked_data_analytics_ecosystem_Theoretical_background_and_essential_elements
+https://www.sciencedirect.com/science/article/pii/S0740624X18302545 
+
 
 ### Purpose
 
