@@ -8,8 +8,10 @@ Marcus Karlsson (2019) Developing services based on Artificial Intelligence http
 
 ### Evaluation, comparison
 
-(2018) The AEGIS Evaluation Framework
-https://www.aegis-bigdata.eu/the-aegis-evaluation-framework/
+(2018) The AEGIS Evaluation Framework https://www.aegis-bigdata.eu/the-aegis-evaluation-framework/
+
+Browne, O., O'Reilly, P., Hutchinson, M. and Krdzavac, N.B., 2019. Distributed data and ontologies: An integrated semantic web architecture enabling more efficient data management. Journal of the Association for Information Science and Technology, 70(6), pp.575-586. https://www.stardog.com/pdf/resources-research/Distributed_Data_and_Ontologies_An_Integrated_Semantic_Web_Architecture_Enabling_Mo.pdf
+
 
 Lněnička, M., 2015. AHP model for the big data analytics platform selection. Acta Informatica Pragensia, 4(2), pp.108-121 https://aip.vse.cz/pdfs/aip/2015/02/01.pdf
 
