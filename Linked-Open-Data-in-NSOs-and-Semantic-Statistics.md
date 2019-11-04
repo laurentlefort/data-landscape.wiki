@@ -19,6 +19,27 @@ W3C Dataset Exchange WG Charter: http://www.w3.org/2017/dxwg/charter Main page: 
 
 **Statistical Linked Data**
 
+***2019-2020 Activities***
+
+Franck Cotton (INSEE) International initiatives http://semstats.org/2019/slides/cotton-international-initiatives.pdf
+* Raphael Troncy> Linked Open Statistics Data Hub is revealed at #semstats by Franck Cotton https://losd-data.staging.derilinx.com A CKAN portal with tools to convert statistics data in #RDF data cube
+* For more information on this project see the presentations at the final workshop in Sofia https://ec.europa.eu/eurostat/cros/content/2019-05-27-essnet-final-event_en 
+* Kudos to the Irish guys for the coupling with CKAN https://ec.europa.eu/eurostat/cros/content/9-publish-and-link-statistical-data-tools-hub-and-pipeline-deirdre-lee_en and 
+Linked Data Publishing for data.gov.ie: Seminars, Methods and Tools https://data.gov.ie/blog/apublishingfordata-gov-ieseminarsmethodsandtools-christophedebruyneanddeclanosullivanadaptcentretcd- 
+
+
+Agenda item 09 docs (Linked Open Data roadmap) discussed at the  @EU_Eurostat  DIME - Directors of Methodology July 2019 meeting https://ec.europa.eu/eurostat/cros/content/dime-itdg-plenary-2-3-july-2019_en
+
+SemStats 2019: Program http://semstats.org/2019/program 
+
+Ric Clarke's (Australian Bureau of Statistics) keynote: http://semstats.org/2019/slides/clarke-relational-machine-learning.pdf 
+
+Jim McCusker, Michel Dumontier, Shruthi Chari, Joanne Luciano and Deborah McGuinness. A Linked Data Representation for Summary Statistics and Grouping Criteria http://semstats.org/2019/slides/mccusker-summary-statistics.pdf 
+
+Evangelos http://semstats.org/2019/slides/kalampokis-CYBELE.pdf and cybele-project.eu https://twitter.com/cybele_h2020?lang=en 
+* Work on DCAT-AP https://gitlab.res.eng.it/cybele/cybele-common-semantic-model 
+EU Business Graph (Semantic Stats challenge) http://semstats.org/2019/slides/cutrona-challenge-eubusinessgraph.pdf 
+
 ***Best Practices***
 
 W3C SDWWG and IG - see information in Linked Geospatial Data page
