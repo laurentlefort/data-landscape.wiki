@@ -92,6 +92,11 @@ Janssen, S.J., Porter, C.H., Moore, A.D., Athanasiadis, I.N., Foster, I., Jones,
 
 Goldstein, A., Raphaeli, O., Fink, L., Hetzroni, A. and Ravid, G., 2019. A Framework for Evaluating Agricultural Ontologies. arXiv preprint arXiv:1906.10450. https://arxiv.org/ftp/arxiv/papers/1906/1906.10450.pdf 
 
+CYBELE project (ongoing) http://cybele-project.eu https://twitter.com/cybele_h2020
+* Statistical Challenges Towards a Semantic Model for Precision Agriculture and Precision Livestock Farming  http://semstats.org/2019/slides/kalampokis-CYBELE.pdf (pres. at SemStats2019) 
+* work on DCAT-AP https://gitlab.res.eng.it/cybele/cybele-common-semantic-model 
+
+
 ### Product footprinting 
 
 **Intersection of Ag and Food/Supply chain sub-domains**
@@ -116,6 +121,7 @@ _AgriFood (ICT-AGRI2 project)_
 Brewster, C., 2017. The landscape of agrifood data standards: From ontologies to messages. In EFITA WCCA 2017 Conference.
 http://www.cbrewster.com/papers/Brewster_EFITA17.pdf and https://www.slideshare.net/christopherbrewster/the-landscape-of-agrifood-data-standards-from-ontologies-to-messages
 * Summary/review (Jan 2018): http://aims.fao.org/activity/blog/agrovoc-and-other-community-agreements-agrifood-related-sectors
+
 ## For Official Statistics
 
 Janssen, S., Andersen, E., Athanasiadis, I.N. and van Ittersum, M.K., 2009. A database for integrated assessment of European agricultural systems. Environmental Science & Policy, 12(5), pp.573-587.
