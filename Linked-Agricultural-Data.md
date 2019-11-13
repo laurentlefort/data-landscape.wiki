@@ -9,6 +9,19 @@ Smart Farm project (2013)
 * Gaire, R., Lefort, L., Compton, M., Falzon, G., Lamb, D. W., & Taylor, K. (2013) Semantic web enabled smart farming. In Proceedings of the 1st International Workshop on Semantic Machine Learning and Linked Open Data (SML2OD) for Agricultural and Environmental Informatics, ISWC .https://www.researchgate.net/publication/255704548_Semantic_Web_Enabled_Smart_Farming
 * Taylor, K., Griffith, C., Lefort, L., Gaire, R., Compton, M., Wark, T., Lamb, D., Falzon, G. and Trotter, M., 2013. Farming the web of things. IEEE Intelligent Systems, 28(6), pp.12-19. https://www.researchgate.net/publication/258045067_Farming_the_Web_of_Things
 
+Citations popping up in my scholar profile
+* Bacco, M., Barsocchi, P., Ferro, E., Gotta, A. and Ruggeri, M., 2019. The digitisation of agriculture: A survey of research activities on Smart Farming. Array, p.100009.
+https://www.sciencedirect.com/science/article/pii/S2590005619300098  
+* Shadrin, D., Menshchikov, A., Somov, A., Bornemann, G., Hauslage, J. and Fedorov, M., 2019. Enabling Precision Agriculture through Embedded Sensing with Artificial Intelligence. IEEE Transactions on Instrumentation and Measurement.  
+https://www.researchgate.net/publication/336541558_Enabling_Precision_Agriculture_through_Embedded_Sensing_with_Artificial_Intelligence 
+* Goldstein, A., Fink, L., Raphaeli, O., Hetzroni, A. and Ravid, G., 2019. Addressing the ‘Tower of Babel’of pesticide regulations: an ontology for supporting pest-control decisions. The Journal of Agricultural Science, pp.1-11. 
+https://www.cambridge.org/core/journals/journal-of-agricultural-science/article/addressing-the-tower-of-babel-of-pesticide-regulations-an-ontology-for-supporting-pestcontrol-decisions/C06D31BFAFF2A499B23C37742CE9B1DC 
+or https://www.researchgate.net/publication/337061483_Addressing_the_'Tower_of_Babel'_of_pesticide_regulations_an_ontology_for_supporting_pest-control_decisions
+_Requested, Cites_
+* Towards a new generation of agricultural system data, models and knowledge products: Information and communication technology https://www.researchgate.net/publication/309892888_Towards_a_new_generation_of_agricultural_system_data_models_and_knowledge_products_Information_and_communication_technology  
+* Nikos Palavitsinis N. Manouselis Agricultural knowledge organization systems: An analysis of an indicative sample January 2013 https://www.researchgate.net/publication/319210246_Agricultural_knowledge_organization_systems_An_analysis_of_an_indicative_sample 
+* Marit Ellen Kragt David J. Pannell Alistair McVittie[...] P. Wilson Improving interdisciplinary collaboration in bio-economic modelling for agricultural systems March 2016 Agricultural Systems https://www.researchgate.net/publication/291421386_Improving_interdisciplinary_collaboration_in_bio-economic_modelling_for_agricultural_systems 
+
 UNE work since then
 * https://www.une.edu.au/research/research-centres-institutes/smart-farm
 * Bahlo, C., Dahlhaus, P., Thompson, H. and Trotter, M., 2019. The role of interoperable data standards in precision livestock farming in extensive livestock systems: A review. Computers and electronics in agriculture, 156, pp.459-466. https://www.sciencedirect.com/science/article/pii/S0168169918312699
