@@ -44,6 +44,34 @@ Trindall, J., Rainbow, R., & Leonard, E., 2018. Enabling digital agriculture in 
 * Paper: http://farminstitute.org.au/LiteratureRetrieve.aspx?ID=162386
 * Slides: https://hortconnections.com.au/wp-content/uploads/2018/07/1-Rohan-Rainbow.pdf  
 
+### Other interesting stuff (November 2021) 
+
+Valeria Pesce - Publications https://www.valeriapesce.name/pubblicazioni **Reports on data standards for Agriculture and their gaps**
+
+Global Agricultural Concept Space (GACS) core concepts https://github.com/gacs/gacs-scheme 
+
+GODAN's list of existing 'AgriSemantics' vocabularies for the exchange of data in the field of food and agriculture.
+https://vest.agrisemantics.org/
+* AgMIP ICASA Master Variable List http://research.agmip.org/display/dev/ICASA+Master+Variable+List 
+* AgGateway Open Standards https://www.aggateway.org/GetConnected/StandardsGuidelines/XML.aspx 
+
+(2020) Performance Evaluation of Sentinel-2 Earth Observation Data Cube Generation in the Context of the EU Common Agricultural Policy
+http://othes.univie.ac.at/64983/1/69612.pdf 
+
+Michael Robertson, Andrew Moore, Simon Barry, David Lamb, David Henry, Jaci Brown, Ross Darnell, Raj Gaire, Michael Grundy, Andrew George and Randall Donohue Digital agriculture Chapter 24
+http://www.agronomyaustraliaproceedings.org/images/sampledata/specialpublications/Australian%20Agriculture%20in%202020%20web%20PDFs%20larger/Australian%20Agriculture%20in%202020%20Pt6Ch24.pdf 
+
+Taylor, K., & Amidy, M. (2020). Data-driven agriculture for rural smallholdings. Journal of Spatial Information Science, 2020(20), 125-135. https://www.josis.org/index.php/josis/article/viewFile/669/285 
+
+RDA Agrisemantics Working Group (2017) Landscaping the Use of Semantics to  Enhance the Interoperability of Agricultural Data
+https://www.rd-alliance.org/system/files/documents/Deliverable1%20-%20Landscaping.pdf
+
+(2018) An Overview of Agricultural Statistical Systems in the Selected Countries. UDA Consulting http://www.udaconsulting.com/sites/default/files/2018-03/AGRI_2017_UDA.pdf 
+
+FrontierSI new name of CRC SI
+* Definition of Agricultural Property – Draft Data Model https://frontiersi.com.au/wp-content/uploads/2021/03/AgriculturalPropertyDraftDataModel_Report_Final_v1.3.pdf 
+* Definition of Agricultural Property – Final Report https://frontiersi.com.au/wp-content/uploads/2021/03/AgriculturePropertyDefinition_Report_v1.3.pdf 
+
 ### Other interesting stuff (July 2019) 
 
 Fleming, Aysha, et al. "Is big data for big farming or for everyone? Perceptions in the Australian grains industry." Agronomy for sustainable development 38.3 (2018): 24.
