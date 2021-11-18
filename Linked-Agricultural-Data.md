@@ -72,6 +72,8 @@ FrontierSI new name of CRC SI
 * Definition of Agricultural Property – Draft Data Model https://frontiersi.com.au/wp-content/uploads/2021/03/AgriculturalPropertyDraftDataModel_Report_Final_v1.3.pdf 
 * Definition of Agricultural Property – Final Report https://frontiersi.com.au/wp-content/uploads/2021/03/AgriculturePropertyDefinition_Report_v1.3.pdf 
 
+2018 An overview of Ag Stats Systems in the Selected Countries http://www.udaconsulting.com/sites/default/files/2018-03/AGRI_2017_UDA.pdf
+
 ### Other interesting stuff (July 2019) 
 
 Fleming, Aysha, et al. "Is big data for big farming or for everyone? Perceptions in the Australian grains industry." Agronomy for sustainable development 38.3 (2018): 24.
