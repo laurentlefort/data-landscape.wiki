@@ -85,9 +85,6 @@ https://github.com/ministryofjustice/security-guidance
 https://github.com/ministryofjustice/cloud-platform 
 https://github.com/ministryofjustice/cloud-platform/tree/main/architecture-decision-record 
 there are also mentions of git-crypt, https://www.agwa.name/projects/git-crypt/ 
- Database 'MDMD Admin WDB', View 'Administration\By Author', Document 'Canada: Data Analytics As A Service (DAAS) and DSNFPS CoP ' (Subject: Canada: Data Analytics As A Service (DAAS) and DSNFPS CoP; Database: MDMD Admin WDB; Author: Laurent Lefort; Created: 09/11/2021; Doc Ref: LLET-C8LA3P)
-
-
 
 Italia https://teamdigitale.governo.it/en/projects/daf.htm
 https://github.com/italia/daf
