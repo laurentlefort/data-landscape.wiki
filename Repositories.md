@@ -23,7 +23,9 @@ SSPLab https://github.com/SSP-Lab
 Franck Cotton INSEE https://github.com/FranckCo?tab=repositories and https://github.com/linked-statistics/xkos 
 
 ONS (UK): https://github.com/ONSdigital 
+ONS Visual https://github.com/ONSvisual
 ONS Big Data https://github.com/ONSBigData
+ONS Geo https://github.com/ONSgeo 
 
 Stats Canada: https://github.com/StatCan 
 Special projects Business data: https://github.com/CSBP-CPSE 
@@ -57,9 +59,10 @@ Methods Portfolio https://methods.officialstatistics.org/algorithms
 
 UNECE: https://github.com/UNECE/ 
 
-Mobile Phone ESSnet Big Data https://github.com/MobilePhoneESSnetBigData 
-
 EU Hackathon https://statisticspoland.github.io/EU_BD_Hackathon/
+
+
+Unofficial Organization for Open Source Projects of Statistics Austria https://github.com/statistikat
 
 
 Funcamp R : https://docs.funcamp.sspcloud.fr/espace-formateur/principes_pedagogiques
@@ -93,8 +96,11 @@ NTTS21 Source code accompanying NTTS 2021 publications https://github.com/NTTSCo
 NTTS2021 large datasets apache parquet (COMTRADE) https://gitlab.com/DavidZenz/ntts2021-large-datasets-apache-parquet
 
 ESSnet on Implementing Shared Statistical Services https://github.com/I3S-ESSnet/
-
-
+Online Job Vacancies ESSnet Big Data https://github.com/OnlineJobVacanciesESSnetBigData
+Mobile Phone ESSnet Big Data https://github.com/MobilePhoneESSnetBigData 
+LOS ESSnet ESSnet on Linked Open Statistics https://github.com/LOS-ESSnet 
+essnetbigdata https://github.com/essnetbigdata 
+ESSnet WP7 - Population https://github.com/ONSBigData/ESSnet-WP7-UK-Case-Study
 
 (2018) Using R in the Statistical Office: the experience of Statistics Netherlands and Statistics Austria
 https://www.revistadestatistica.ro/wp-content/uploads/2018/03/RRS_1_2018_A02.pdf
