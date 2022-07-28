@@ -1,3 +1,5 @@
+
+
 Gitting the most out of version control https://github.com/best-practice-and-impact/ons-github-post and other 'best practices' for Quality Assurance of Code for Analysis and Research https://best-practice-and-impact.github.io/qa-of-code-guidance/intro.html 
 
 Eurostat
@@ -39,6 +41,8 @@ Census Bureau: artificial intelligence and data science https://github.com/XDgov
  xD (eXtreme Development?) GitHub repo of the U.S. Census Bureau - Building cutting-edge data products for the public good https://github.com/XDgov
 https://github.com/XDgov/ML-NLP-Resource-List managed by christian.l.moscardi@census.gov -  @c_moscardi
 
+Statistics Sweden https://github.com/statisticssweden
+
 ISTAT  https://github.com/SDMXISTATTOOLKIT
 
 UN Global Platform https://github.com/UNGlobalPlatform and https://twitter.com/unbigdata
@@ -52,11 +56,10 @@ Mobile Phone ESSnet Big Data https://github.com/MobilePhoneESSnetBigData
 
 EU Hackathon https://statisticspoland.github.io/EU_BD_Hackathon/
 
-
- Database 'MDMD Admin WDB', View 'Administration\Date Modified', Document 'French (INSEE-led) R and Python Community of Practices [SEC=OFFICIAL]' (Subject: French (INSEE-led) R and Python Community of Practices [SEC=OFFICIAL]; Database: MDMD Admin WDB; Author: Laurent Lefort; Created: 27/09/2021; Doc Ref: LLET-C79257)
 UtiliteR - INSEE-centric, R
 for internal servers and AWS-supported sandpit servers
 UtilitR book (R) https://www.book.utilitr.org/index.html 
+
 Guide des bonnes pratiques en R à l’usage des statisticiens publics https://www.pratiques.utilitr.org/ 
 Issues https://github.com/InseeFrLab/utilitR/issues
 Onyxia SSP Cloud platform (sandpit server on AWS)
@@ -70,7 +73,8 @@ Lino Galiana
 Python pour les data scientists et économistes - ENSAE https://linogaliana-teaching.netlify.app/course/ and https://github.com/linogaliana/python-datascientist   
 Travail collaboratif avec R : https://gitlab.com/linogaliana/collaboratif 
 pocker: A docker container to integrate R and Python in CI/CD frameworks https://linogaliana.netlify.app/post/pocker/pocker-a-docker-container-to-use-r-and-python-together/ 
- Database 'MDMD Admin WDB', View 'Administration\By Author', Document 'UK ONS Data Science Campus and related RAP Community of Practice [SEC=OFFICIAL]' (Subject: UK ONS Data Science Campus and related RAP Community of Practice [SEC=OFFICIAL]; Database: MDMD Admin WDB; Author: Laurent Lefort; Created: 18/10/2021; Doc Ref: LLET-C7W5C8)
+
+
 Gitting the most out of version control https://github.com/best-practice-and-impact/ons-github-post and other 'best practices' for Quality Assurance of Code for Analysis and Research https://best-practice-and-impact.github.io/qa-of-code-guidance/intro.html 
 
 Learner Guide: Accessing Data Science Campus Course Materials https://datasciencecampus.github.io/DSCA_course_materials_guide/   + other DSCA repositories in https://github.com/datasciencecampus 
@@ -83,8 +87,10 @@ https://github.com/ministryofjustice/cloud-platform/tree/main/architecture-decis
 there are also mentions of git-crypt, https://www.agwa.name/projects/git-crypt/ 
  Database 'MDMD Admin WDB', View 'Administration\By Author', Document 'Canada: Data Analytics As A Service (DAAS) and DSNFPS CoP ' (Subject: Canada: Data Analytics As A Service (DAAS) and DSNFPS CoP; Database: MDMD Admin WDB; Author: Laurent Lefort; Created: 09/11/2021; Doc Ref: LLET-C8LA3P)
 
-Monash University Data Fluency https://www.monash.edu/data-fluency/workshops and https://github.com/MonashDataFluency 
+
 
 Italia https://teamdigitale.governo.it/en/projects/daf.htm
 https://github.com/italia/daf
 https://www.bigpolicycanvas.eu/community/kb/italian-data-analytics-framework-daf
+
+Monash University Data Fluency https://www.monash.edu/data-fluency/workshops and https://github.com/MonashDataFluency 
