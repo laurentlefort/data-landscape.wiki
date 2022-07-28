@@ -1,6 +1,9 @@
 
+Turing Way chapters on Git https://the-turing-way.netlify.app/reproducible-research/vcs.html and GitHub
+https://the-turing-way.netlify.app/collaboration/github-novice.html or via https://github.com/alan-turing-institute/the-turing-way
 
 Gitting the most out of version control https://github.com/best-practice-and-impact/ons-github-post 
+Git Configuration (tips) https://github.com/best-practice-and-impact/ons-git-config
 
 best practices for Quality Assurance of Code for Analysis and Research https://best-practice-and-impact.github.io/qa-of-code-guidance/intro.html 
 https://github.com/ministryofjustice?q=Analytical&type=&language= 
@@ -12,6 +15,9 @@ UtilitR book (R) https://www.book.utilitr.org/index.html and Guide des bonnes pr
 Formation Git https://github.com/romain-warnan/formation-git
 
 Eurostat: https://github.com/eurostat
+NLP4Stat https://github.com/eurostat/NLP4Stat
+
+Statistical Information System Collaboration Community (Community website https://siscc.org/). https://gitlab.com/sis-cc and https://sis-cc.gitlab.io/dotstatsuite-documentation/
 
 JDemetra: https://github.com/jdemetra
 
@@ -45,7 +51,8 @@ Statistics Netherlands: https://github.com/Statistics-Netherlands
 Knowledge group on statistical computing https://github.com/SNStatComp 
 StatsNL awesome statistics software https://github.com/SNStatComp/awesome-official-statistics-software
 
-U.S. Census Bureau xD (eXtreme Development?) GitHub repo of the  - Building cutting-edge data products for the public good https://github.com/XDgov
+U.S. Census Bureau https://github.com/uscensusbureau
+xD (eXtreme Development?) GitHub repo of the  - Building cutting-edge data products for the public good https://github.com/XDgov
 https://github.com/XDgov/ML-NLP-Resource-List 
 
 Labor Dynamics Institute - Lars Vilhuber https://github.com/labordynamicsinstitute
@@ -102,5 +109,13 @@ LOS ESSnet ESSnet on Linked Open Statistics https://github.com/LOS-ESSnet
 essnetbigdata https://github.com/essnetbigdata 
 ESSnet WP7 - Population https://github.com/ONSBigData/ESSnet-WP7-UK-Case-Study
 
+(2021) To share or not to share: code sharing in social science 
+https://www.ncrm.ac.uk/documents/To%20share%20or%20not%20to%20share%20transcript.pdf
+
 (2018) Using R in the Statistical Office: the experience of Statistics Netherlands and Statistics Austria
 https://www.revistadestatistica.ro/wp-content/uploads/2018/03/RRS_1_2018_A02.pdf
+
+(2019) Exploring the potential of semantics on the git protocol and its extensions
+https://dgraux.github.io/supervision/Boeckmann_Kubitza_Msc_2019.pdf Project pulling out data about source code out of github
+http://www.semangit.de/ and https://github.com/SemanGit/SemanGit/blob/master/Documentation/ontology/semangitontology.ttl
+
