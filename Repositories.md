@@ -1,3 +1,4 @@
+# Guidelines
 
 Turing Way chapters on Git https://the-turing-way.netlify.app/reproducible-research/vcs.html and GitHub
 https://the-turing-way.netlify.app/collaboration/github-novice.html or via https://github.com/alan-turing-institute/the-turing-way
@@ -14,6 +15,8 @@ Advanced Analytics Workspace https://statcan.github.io/daaas/en/ and Collaborati
 UtilitR book (R) https://www.book.utilitr.org/index.html and Guide des bonnes pratiques en R à l’usage des statisticiens publics https://www.pratiques.utilitr.org/ 
 Formation Git https://github.com/romain-warnan/formation-git
 
+# Repositories
+
 Eurostat: https://github.com/eurostat
 NLP4Stat https://github.com/eurostat/NLP4Stat
 
@@ -23,7 +26,7 @@ JDemetra: https://github.com/jdemetra
 
 Jacopo Grazzinin https://github.com/gjacopo
 
-INSEE France: https://github.com/INSEEfr 
+INSEE France: https://github.com/INSEEfr and INSEE Lab: https://github.com/INSEELabfr 
 
 SSPLab https://github.com/SSP-Lab 
 Franck Cotton INSEE https://github.com/FranckCo?tab=repositories and https://github.com/linked-statistics/xkos 
@@ -109,6 +112,21 @@ LOS ESSnet ESSnet on Linked Open Statistics https://github.com/LOS-ESSnet
 essnetbigdata https://github.com/essnetbigdata 
 ESSnet WP7 - Population https://github.com/ONSBigData/ESSnet-WP7-UK-Case-Study
 
+## Automated search
+
+Central Statistic Office, Ireland https://github.com/CSOIreland 
+
+Columbia, Departamento Administrativo Nacional de Estadística (DANE) https://github.com/dane-colombia
+
+Latvia, Central Statistical Bureau of Latvia https://github.com/CSBLatvia 
+
+Statistical Office of the Slovak Republic https://github.com/SO-SR 
+
+Vanuatu-National-Statistics-Office https://github.com/Vanuatu-National-Statistics-Office 
+
+
+# Articles
+
 (2021) To share or not to share: code sharing in social science 
 https://www.ncrm.ac.uk/documents/To%20share%20or%20not%20to%20share%20transcript.pdf
 
@@ -118,4 +136,5 @@ https://www.revistadestatistica.ro/wp-content/uploads/2018/03/RRS_1_2018_A02.pdf
 (2019) Exploring the potential of semantics on the git protocol and its extensions
 https://dgraux.github.io/supervision/Boeckmann_Kubitza_Msc_2019.pdf Project pulling out data about source code out of github
 http://www.semangit.de/ and https://github.com/SemanGit/SemanGit/blob/master/Documentation/ontology/semangitontology.ttl
+
 
