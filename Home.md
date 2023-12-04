@@ -1,9 +1,22 @@
 Welcome to the data-landscape wiki!
 
-A page about what's happening in other National Statistical Offices (NSOs) and beyond 
+A page about what's happening in other National Statistical Offices (NSOs) 
 
 * [Official and experimental statistics](https://github.com/laurentlefort/data-landscape/wiki/Official-and-experimental-statistics)  _NSOs and collaborators_
 * [Data Science Centers/Institutes](https://github.com/laurentlefort/data-landscape/wiki/Data-Science-centers-and-institutes) _Also data focused, social science analytics_
 * [Service Innovation in Government](https://github.com/laurentlefort/data-landscape/wiki/Service-Innovation-in-Gov) 
 * [Linked Open Data in NSOs and Semantic Statistics](https://github.com/laurentlefort/data-landscape/wiki/Linked-Open-Data-in-NSOs-and-Semantic-Statistics)
 * [Linked Geospatial Data in NSOs ](https://github.com/laurentlefort/data-landscape/wiki/Linked-Geospatial-Data-in-NSOs)
+* [Official and experimental statistics](https://github.com/laurentlefort/data-landscape/wiki/Official-and-experimental-statistics)
+* [Repositories](https://github.com/laurentlefort/data-landscape/wiki/Repositories)
+
+and beyond 
+
+* [AI Landscape](https://github.com/laurentlefort/data-landscape/wiki/AI-Landscape)
+* [AIS Data Landscape](https://github.com/laurentlefort/data-landscape/wiki/AIS-Data-Landscape)
+* [Analytics 4.0](https://github.com/laurentlefort/data-landscape/wiki/Analytics-4.0)
+* [Data Science and Governance skills](https://github.com/laurentlefort/data-landscape/wiki/Data-Science-and-Governance-skills)
+* [Data Science centers and institutes](https://github.com/laurentlefort/data-landscape/wiki/Data-Science-centers-and-institutes)
+* [Linked Agricultural Data](https://github.com/laurentlefort/data-landscape/wiki/Linked-Agricultural-Data)
+* [Secure Data Access Centers](https://github.com/laurentlefort/data-landscape/wiki/Secure-Data-Access-Centers)
+* [Service Innovation in Gov](https://github.com/laurentlefort/data-landscape/wiki/Service-Innovation-in-Gov)
