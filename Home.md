@@ -8,7 +8,8 @@ A page about what's happening in other National Statistical Offices (NSOs)
 * [Linked Open Data in NSOs and Semantic Statistics](https://github.com/laurentlefort/data-landscape/wiki/Linked-Open-Data-in-NSOs-and-Semantic-Statistics)
 * [Linked Geospatial Data in NSOs ](https://github.com/laurentlefort/data-landscape/wiki/Linked-Geospatial-Data-in-NSOs)
 * [Official and experimental statistics](https://github.com/laurentlefort/data-landscape/wiki/Official-and-experimental-statistics)
-* [Repositories](https://github.com/laurentlefort/data-landscape/wiki/Repositories)
+* [Repositories](https://github.com/laurentlefort/data-landscape/wiki/Repositories) superseded by [NSOs on Github](https://github.com/laurentlefort/git_training/blob/main/Challenge1.md)
+* [Data Quality](https://github.com/laurentlefort/data-landscape/wiki/Data-Quality)
 
 and beyond 
 
