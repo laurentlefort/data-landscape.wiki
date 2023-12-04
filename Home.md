@@ -21,3 +21,4 @@ and beyond
 * [Linked Agricultural Data](https://github.com/laurentlefort/data-landscape/wiki/Linked-Agricultural-Data)
 * [Secure Data Access Centers](https://github.com/laurentlefort/data-landscape/wiki/Secure-Data-Access-Centers)
 * [Service Innovation in Gov](https://github.com/laurentlefort/data-landscape/wiki/Service-Innovation-in-Gov)
+* [Kinship relations](https://github.com/laurentlefort/data-landscape/wiki/Kinship-relations)
