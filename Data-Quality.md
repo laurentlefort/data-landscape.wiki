@@ -1,5 +1,7 @@
 ## Shortlisted papers
 
+For a historical perspective see [The Evolution of Data Quality: Understanding the Transdisciplinary Origins of Data Quality Concepts and Approaches](https://www.annualreviews.org/doi/full/10.1146/annurev-statistics-060116-054114)
+
 2000 What Is Data Quality A Distillation of Experience https://dsbb.imf.org/content/pdfs/paper.pdf
 
 2008 A methodological process for assessing variables coming from administrative sources. An application to the Tax Authority Source https://www.researchgate.net/publication/237723346_A_methodological_process_for_assessing_variables_coming_from_administrative_sources_An_application_to_the_Tax_Authority_Source_Sector_Studies
@@ -58,7 +60,7 @@
 
 2023 Data Pipeline Quality Influencing Factors, Root Causes of Data-related Issues, and Processing Problem Areas for Developers https://arxiv.org/pdf/2309.07067.pdf    
 
-## Longer list
+## Data quality for the integration of admin data sources 
 
 ### Unit error theory
 
@@ -160,3 +162,92 @@ Brown, J., Bycroft, C., Di Cecco, D., Elleouet, J., Powell, G., Račinskij, V., 
 https://opus.lib.uts.edu.au/bitstream/10453/143789/2/Survey_Statistician_2020_July_N82_03.pdf Siu-Ming co-author
 
 Zhang, L. C. (2021). On provision of UK neighbourhood population statistics beyond 2021. arXiv preprint arXiv:2111.03100.  https://arxiv.org/pdf/2111.03100.pdf Fractional counting 
+
+## longer list (to re-arrange) 
+
+### Toolkits
+
+2021 Facilitating harmonized data quality assessments. A data quality framework for observational health research data collections with software implementations in R
+* https://bmcmedresmethodol.biomedcentral.com/articles/10.1186/s12874-021-01252-7
+* https://cran.r-project.org/web/packages/dataquieR/dataquieR.pdf
+
+2019 Constructing a toolkit to evaluate quality of state and local administrative data https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7479930/pdf/ijpds-04-937.pdf
+* https://chapinhall.github.io/FSSDC/data-file-orientation-toolkit/
+* https://github.com/chapinhall/FSSDC/tree/master/data-file-orientation-toolkit
+
+van der Loo, M., de Jonge, E., & Hsieh, P. (2018). validate: Data validation infrastructure. R package version 0.2.6. https://cran.r-project.org/web/packages/validate/index.html
+
+2023 Cedric De Boom, Michael Reusens: Changing Data Sources in the Age of Machine Learning for Official Statistics 
+* https://unece.org/sites/default/files/2023-05/ML2023_S2_Belgium_deBoom_Paper.pdf
+* https://unece.org/sites/default/files/2023-05/ML2023_S2_Belgium_deBoom_P.pdf
+
+2002 Data stewardship Report by the CES Task Force
+https://unece.org/sites/default/files/2022-06/Data_Stewardship_ver_1_020622%20-%20for%20consultation.pdf
+
+2023 Data Pipeline Quality Influencing Factors, Root Causes of Data-related Issues, and Processing Problem Areas for Developers
+https://arxiv.org/pdf/2309.07067.pdf
+
+2022 Data Smells Categories, Causes and Consequences, and Detection of Suspicious Data in AI-based Systems
+https://dl.acm.org/doi/pdf/10.1145/3522664.3528590
+
+Approaches to Identifying Data Quality Issues: The Role of the Data Broker
+https://www.researchgate.net/profile/Arif-Wibisono/publication/375644899_Approaches_to_Identifying_Data_Quality_Issues_The_Role_of_the_Data_Broker
+
+### MIAD - Methodologies for an Integrated Use of Administrative Data in the Statistical Process (2013 – 2014)
+
+MIAD - Methodologies for an Integrated Use of Administrative Data in the Statistical Process
+https://cros-legacy.ec.europa.eu/content/miad-methodologies-integrated-use-administrative-data-statistical-process_en
+via https://unstats.un.org/UNSDWebsite/capacity-development/admin-data/inventory
+
+Julie Trépanier, Claude Julien and John Kovar  Reporting Response Rates when Survey and Administrative Data are Combined
+https://www.fcsm.gov/assets/files/docs/2005FCSM_Trepanier_Julien_Kovar_VIIA.pdf
+
+2016 Complementing the GSBPM with Quality Indicators for admin data and mixed sources
+https://unece.org/fileadmin/DAM/stats/documents/ece/ces/ge.58/2016/mtg4/PPT_11_QIs_for_admin_data_v4.1.pdf
+
+### ONS / UK
+
+2020 ONS working paper series no 19 – An error framework for longitudinal administrative sources; its use for understanding the statistical properties of data for international migration
+https://www.ons.gov.uk/methodology/methodologicalpublications/generalmethodology/onsworkingpaperseries/onsworkingpaperseriesno19anerrorframeworkforlongitudinaladministrativesourcesitsuseforunderstandingthestatisticalpropertiesofdataforinternationalmigration
+
+2023 ONS working paper series no 30 – Cataloguing errors in administrative and alternative data sources – what, when and how
+https://www.ons.gov.uk/methodology/methodologicalpublications/generalmethodology/onsworkingpaperseries/cataloguingerrorsinadministrativeandalternativedatasourceswhatwhenandhow
+
+2023 ONS working paper series no 29 – Exploring the quality of administrative data using qualitative methods https://www.ons.gov.uk/methodology/methodologicalpublications/generalmethodology/onsworkingpaperseries/exploringthequalityofadministrativedatausingqualitativemethods
+
+2021 ONS Framework for Assuring the Quality of Administrative Data for Use in the 2021 Census of England and Wales: A Working Paper
+https://uksa.statisticsauthority.gov.uk/wp-content/uploads/2021/05/EAP144-Framework-quality-assurance-of-admin-data.pdf
+
+2023 Quality of administrative data in statistics https://analysisfunction.civilservice.gov.uk/policy-store/quality-of-administrative-data-in-statistics/ and
+https://best-practice-and-impact.github.io/admin-data-quality-stats/index.html
+
+Quality Assurance of Administrative Data (QAAD) https://osr.statisticsauthority.gov.uk/publication/administrative-data-and-official-statistics/pages/1/
+
+Administrative Data QA Toolkit https://osr.statisticsauthority.gov.uk/wp-content/uploads/2019/02/qualityassurancetoolkit_updated_Feb19_2.pdf
+
+
+### ISTAT
+
+2016 ISTAT Guidelines for the quality of statistical processes that use administrative data  Version 1.1 August 2016
+https://www.istat.it/it/files/2013/04/Linee-Guida-v1.1-Versione-inglese.pdf
+
+### Statistics Austria
+
+2012 A QUALITY MONITORING SYSTEM FOR STATISTICS BASED ON ADMINISTRATIVE DATA https://unece.org/fileadmin/DAM/stats/documents/ece/ces/ge.44/2012/mtg2/WP11.pdf
+
+A Quality Framework for Statistics based on Administrative Data Sources  using the Example of the Austrian Census 2011 https://www.fao.org/3/I9366EN/i9366en.pdf
+
+2019 Statistics Austria Quality assessment of administrative data  Documentation of Methods
+https://www.statistik.at/fileadmin/pages/402/documentation_of_methods.pdf
+
+### USA
+
+2013 Data Quality Assessment Tool for Administrative Data
+https://nces.ed.gov/fcsm/pdf/DataQualityAssessmentTool.pdf
+
+Integrated Data Quality Subcommittee https://www.fcsm.gov/resources/data-quality-subcommittee/
+
+2021 Leveraging the Data Quality Framework Workshop https://www.fcsm.gov/assets/files/docs/2021-09-10_Leveraging_the_Data_Quality_Framework_Workshop_Slides.pdf
+
+2018 Transparent Quality Reporting in the Integration of Multiple Data Sources  
+https://www.fcsm.gov/assets/files/docs/Quality_Integrated_Data.pdf
