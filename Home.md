@@ -22,3 +22,8 @@ and beyond
 * [Secure Data Access Centers](https://github.com/laurentlefort/data-landscape/wiki/Secure-Data-Access-Centers)
 * [Service Innovation in Gov](https://github.com/laurentlefort/data-landscape/wiki/Service-Innovation-in-Gov)
 * [Kinship relations](https://github.com/laurentlefort/data-landscape/wiki/Kinship-relations)
+
+Also added KG technologies pages
+* [KG use cases](https://github.com/laurentlefort/data-landscape/wiki/KG-use-cases)
+* [KG Benchmarks](https://github.com/laurentlefort/data-landscape/wiki/KG-Benchmarks)
+* [AWS Neptune](https://github.com/laurentlefort/data-landscape/wiki/AWS-Neptune)
