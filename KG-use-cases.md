@@ -59,6 +59,19 @@ RDFox https://www.oxfordsemantic.tech/rdfox
 
 ### Family 2: Graph Databases claiming to be better than triple stores in specific areas
 
+#### Longitudinal Knowledge Graph
+
+Graph Feature Engineering for Longitudinal Data (aka Time Series) https://annals-csis.org/Volume_30/drp/pdf/45.pdf
+
+Analyzing longitudinal Data in Knowledge Graphs utilizing shrinking pseudo-triangles https://annals-csis.org/Volume_30/drp/pdf/45.pdf
+
+2023 Graph Feature Engineering for Longitudinal Data (aka Time Series) https://www.linkedin.com/pulse/graph-feature-engineering-longitudinal-data-aka-time-series-tallman
+
+Giabelli, A., Malandri, L., Mercorio, F., & Mezzanzanica, M. (2022). GraphLMI: A data driven system for exploring labor market information through graph databases. Multimedia Tools and Applications, 81(3), 3061-3090.
+https://dl.acm.org/doi/abs/10.1007/s11042-020-09115-x Paywalled, uses Cypher
+
+#### Property Graph DBs
+
 2023 DuckPGQ: Efficient Property Graph Queries in an analytical RDBMS https://www.cidrdb.org/cidr2023/papers/p66-wolde.pdf
 * DuckDb https://duckdb.org/ Extensive SQL support; Direct Parquet & CSV querying
 
@@ -157,10 +170,35 @@ FROCKG - Fact Checking for Large Enterprise Knowledge Graphs https://frockg.eu/d
 
 Raphaël Conde Salazar, Clément Jonquet, Danai Symeonidou (2023) Classification of Linking Problem Types for Linking Semantic Data https://ebooks.iospress.nl/volumearticle/64021
 
+### Reasoning in KGs 
 
- 
+Rebecca Jahn (2021) Reasoning in Knowledge Graphs Methods and Techniques https://repositum.tuwien.at/bitstream/20.500.12708/17187/1/Jahn%20Rebecca%20-%202021%20-%20Reasoning%20in%20Knowledge%20Graphs%20Methods%20and%20Techniques.pdf 
 
+Liang, K., Meng, L., Liu, M., Liu, Y., Tu, W., Wang, S., ... & Sun, F. (2022). Reasoning over Different Types of Knowledge Graphs: Static, Temporal and Multi-Modal. https://arxiv.org/pdf/2212.05767.pdf  
+
+Chen, Y., Li, H., Li, H., Liu, W., Wu, Y., Huang, Q., & Wan, S. (2022). An overview of knowledge graph reasoning: key technologies and applications. Journal of Sensor and Actuator Networks, 11(4), 78. https://www.mdpi.com/1961864 
+
+And related resources:
+* Awesome Knowledge Graph Reasoning https://github.com/LIANGKE23/Awesome-Knowledge-Graph-Reasoning 
+* Awesome Deep Graph Reasoning https://github.com/yueliu1999/Awesome-Deep-Graph-Clustering
+*  Awesome-LLM-KG https://github.com/RManLuo/Awesome-LLM-KG  + roadmap paper: Unifying Large Language Models and Knowledge Graphs: A Roadmap https://arxiv.org/abs/2306.08302 .
  
+#### KG Construction 
+
+Hofer, M., Obraczka, D., Saeedi, A., Köpcke, H., & Rahm, E. Construction of Knowledge Graphs: Current State and Challenges https://www.semantic-web-journal.net/system/files/swj3498.pdf
+
+Hartmann, P. Enhancing user-controlled contexts: An innovative approach for handling complex scientific data.
+https://project-archive.inf.ed.ac.uk/msc/20214776/msc_proj.pdf Master of Sc. Owl2Ready
+
+Iglesias, E., Jozashoori, S., & Vidal, M. E. (2023). Scaling up knowledge graph creation to large and heterogeneous data sources. Journal of Web Semantics, 75, 100755.
+https://arxiv.org/pdf/2201.09694.pdf
+
+Torabinejad, M. (2020). Normalization Techniques For Improving The Performance Of Knowledge Graph Creation Pipelines (Master's thesis, Hannover: Gottfried Wilhelm Leibniz Universität Hannover).  https://www.repo.uni-hannover.de/bitstream/handle/123456789/10143/Normalization_techniques_for_Improving_the_performance_of_knowledge_graph_creation_pipelines.pdf?sequence=1&isAllowed=y
+
+Galkin, M., Auer, S., Kim, H., & Scerri, S. (2016, February). Integration strategies for enterprise knowledge graphs. In 2016 ieee tenth international conference on semantic computing (icsc) (pp. 242-245). IEEE.  https://citeseerx.ist.psu.edu/document?repid=rep1&type=pdf&doi=2c73410b273a29e708820937821aa955fd74272b
+
+Babalou, S. et al (2022) What is needed in a Knowledge Graph Management Platform? A survey and a proposal.
+https://openreview.net/pdf?id=SFIx1eHodWc
 
  
 
