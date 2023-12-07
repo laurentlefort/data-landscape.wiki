@@ -105,3 +105,19 @@ https://homepages.cwi.nl/~boncz/msc/2023-DavidPuroja.pdf
 * https://ldbcouncil.org/benchmarks/finbench/finbench-talk-16th-tuc.pdf
 
 Agnos.ai https://benchmark.agnos.ai/
+
+### Misc.
+
+A design space for RDF data representations https://link.springer.com/article/10.1007/s00778-021-00725-x
+
+Extraction of Validating Shapes from very large Knowledge Graphs https://www.vldb.org/pvldb/vol16/p1023-rabbani.pdf 
+* https://relweb.cs.aau.dk/qse/
+* https://github.com/dkw-aau/qse
+* https://github.com/dkw-aau/qse/blob/main/VLDB_Reproducibility.md
+
+2021 1st workshop on Squaring the circle on graphs https://mosaicrown.github.io/scg2021/
+
+(2019) In-Depth Benchmarking of Graph Database Systems with the Linked Data Benchmark Council (LDBC) Social Network Benchmark (SNB)
+https://arxiv.org/pdf/1907.07405.pdf Neo4J vs. TigerGraph
+
+Matteo Lissandrini, Martin Brugnara et al https://github.com/szarnyasg/graph-databases-testsuite
