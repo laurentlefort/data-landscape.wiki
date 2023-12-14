@@ -14,6 +14,7 @@ A page about what's happening in other National Statistical Offices (NSOs)
 and beyond 
 
 * [AI Landscape](https://github.com/laurentlefort/data-landscape/wiki/AI-Landscape)
+* [ML Quality](https://github.com/laurentlefort/data-landscape/wiki/ML-Quality)
 * [AIS Data Landscape](https://github.com/laurentlefort/data-landscape/wiki/AIS-Data-Landscape)
 * [Analytics 4.0](https://github.com/laurentlefort/data-landscape/wiki/Analytics-4.0)
 * [Data Science and Governance skills](https://github.com/laurentlefort/data-landscape/wiki/Data-Science-and-Governance-skills)
