@@ -29,4 +29,5 @@ Also added KG technologies pages
 * [KG Reasoning](https://github.com/laurentlefort/data-landscape/wiki/KG-Reasoning)
 * [KGs in NSOs and Central Banks](https://github.com/laurentlefort/data-landscape/wiki/KGs-in-NSOs-and-Central-Banks)
 * [KG Benchmarks](https://github.com/laurentlefort/data-landscape/wiki/KG-Benchmarks)
+* [Data protection, Statistical Disclosure Control in KGs](https://github.com/laurentlefort/data-landscape/wiki/Data-protection,-Statistical-Disclosure-Control-in-KGs)
 * [AWS Neptune](https://github.com/laurentlefort/data-landscape/wiki/AWS-Neptune)
