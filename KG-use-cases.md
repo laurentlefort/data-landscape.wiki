@@ -170,18 +170,10 @@ FROCKG - Fact Checking for Large Enterprise Knowledge Graphs https://frockg.eu/d
 
 Raphaël Conde Salazar, Clément Jonquet, Danai Symeonidou (2023) Classification of Linking Problem Types for Linking Semantic Data https://ebooks.iospress.nl/volumearticle/64021
 
-### Reasoning in KGs 
+#### Reasoning in KGs 
 
-Rebecca Jahn (2021) Reasoning in Knowledge Graphs Methods and Techniques https://repositum.tuwien.at/bitstream/20.500.12708/17187/1/Jahn%20Rebecca%20-%202021%20-%20Reasoning%20in%20Knowledge%20Graphs%20Methods%20and%20Techniques.pdf 
+[KG Reasoning](https://github.com/laurentlefort/data-landscape/wiki/KG-Reasoning)
 
-Liang, K., Meng, L., Liu, M., Liu, Y., Tu, W., Wang, S., ... & Sun, F. (2022). Reasoning over Different Types of Knowledge Graphs: Static, Temporal and Multi-Modal. https://arxiv.org/pdf/2212.05767.pdf  
-
-Chen, Y., Li, H., Li, H., Liu, W., Wu, Y., Huang, Q., & Wan, S. (2022). An overview of knowledge graph reasoning: key technologies and applications. Journal of Sensor and Actuator Networks, 11(4), 78. https://www.mdpi.com/1961864 
-
-And related resources:
-* Awesome Knowledge Graph Reasoning https://github.com/LIANGKE23/Awesome-Knowledge-Graph-Reasoning 
-* Awesome Deep Graph Reasoning https://github.com/yueliu1999/Awesome-Deep-Graph-Clustering
-*  Awesome-LLM-KG https://github.com/RManLuo/Awesome-LLM-KG  + roadmap paper: Unifying Large Language Models and Knowledge Graphs: A Roadmap https://arxiv.org/abs/2306.08302 .
  
 #### KG Construction 
 
