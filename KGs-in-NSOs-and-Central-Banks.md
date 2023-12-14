@@ -19,24 +19,19 @@ Keynote at SemStats workshop 2019
 
 ### KGs at ISTAT 
 
-2023 A Knowledge Representation Approach for Modeling Aggregates: A case study at ISTAT https://www.ital-ia2023.it/submission/61/paper
+
+ISTAT Statistical Register Integration using Virtual Graph (ODBM/Monolith) 
+* 2023 A Knowledge Representation Approach for Modeling Aggregates: A case study at ISTAT https://www.ital-ia2023.it/submission/61/paper
 * Monolith http://www.monolith.obdasystems.com/monolith-user-manual/
+via Convegno Nazionale CINI sull'Intelligenza Artificiale https://www.ital-ia2023.it/
 
-Cinzia Daraio, Simone Di Leo & Monica Scannapieco  (2022) Accounting for quality in data integration systems: a completeness-aware integration approach https://link.springer.com/article/10.1007/s11192-022-04266-0 RISIS example
-
-Marco Angelini, Cinzia Daraio, Maurizio Lenzerini, Francesco Leotta & Giuseppe Santucci  (2020) Performance model’s development: a novel approach encompassing ontology-based data access and visual analytics
-https://link.springer.com/article/10.1007/s11192-020-03689-x
-
-Roberta Radini, Monica Scannapieco, Laura Tosco (2018) The Italian Integrated System of Statistical Registers: Design and Implementation of an Ontology-based Data Integration Architecture
-https://www.istat.it/it/files/2018/11/Scannapieco_original-paper.pdf Family example
-
-On the Experimental Usage of Ontology-based Data Management for the Italian Integrated System of Statistical Registers: Quality Issues https://cs.unibg.it/savo/papers/q2018.pdf
-
-(2016) The advantages of an Ontology-Based Data Management approach: openness, interoperability and data quality https://iris.uniroma1.it/retrieve/handle/11573/872809/1803249/Daraio_preprint_The-advantages_2016.pdf
-
-Lorenzo Lepore, Giacomo Ronconi, Marco Ruzzi, Valerio Santarelli (2021) Monolith 2.0: the Semantic OBDM Knowledge Graph Platform https://ceur-ws.org/Vol-2980/paper353.pdf
-
-Babalou, S. (2022). What is needed in a Knowledge Graph Management Platform? A survey and a proposal. https://openreview.net/pdf?id=SFIx1eHodWc
+* Cinzia Daraio, Simone Di Leo & Monica Scannapieco  (2022) Accounting for quality in data integration systems: a completeness-aware integration approach https://link.springer.com/article/10.1007/s11192-022-04266-0 RISIS example
+* Marco Angelini, Cinzia Daraio, Maurizio Lenzerini, Francesco Leotta & Giuseppe Santucci  (2020) Performance model’s development: a novel approach encompassing ontology-based data access and visual analytics https://link.springer.com/article/10.1007/s11192-020-03689-x
+* Roberta Radini, Monica Scannapieco, Laura Tosco (2018) The Italian Integrated System of Statistical Registers: Design and Implementation of an Ontology-based Data Integration Architecture https://www.istat.it/it/files/2018/11/Scannapieco_original-paper.pdf Family example
+* On the Experimental Usage of Ontology-based Data Management for the Italian Integrated System of Statistical Registers: Quality Issues https://cs.unibg.it/savo/papers/q2018.pdf
+* (2016) The advantages of an Ontology-Based Data Management approach: openness, interoperability and data quality https://iris.uniroma1.it/retrieve/handle/11573/872809/1803249/Daraio_preprint_The-advantages_2016.pdf
+* Lorenzo Lepore, Giacomo Ronconi, Marco Ruzzi, Valerio Santarelli (2021) Monolith 2.0: the Semantic OBDM Knowledge Graph Platform https://ceur-ws.org/Vol-2980/paper353.pdf
+* Babalou, S. (2022). What is needed in a Knowledge Graph Management Platform? A survey and a proposal. https://openreview.net/pdf?id=SFIx1eHodWc
 
 ### KGs at Banca d'Italia 
 
