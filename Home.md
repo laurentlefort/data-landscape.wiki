@@ -27,5 +27,6 @@ Also added KG technologies pages
 * [(Knowledge) Graph libraries](https://github.com/laurentlefort/data-landscape/wiki/(Knowledge)-Graph-libraries)
 * [KG use cases](https://github.com/laurentlefort/data-landscape/wiki/KG-use-cases)
 * [KG Reasoning](https://github.com/laurentlefort/data-landscape/wiki/KG-Reasoning)
+* [KGs in NSOs and Central Banks](https://github.com/laurentlefort/data-landscape/wiki/KGs-in-NSOs-and-Central-Banks)
 * [KG Benchmarks](https://github.com/laurentlefort/data-landscape/wiki/KG-Benchmarks)
 * [AWS Neptune](https://github.com/laurentlefort/data-landscape/wiki/AWS-Neptune)
