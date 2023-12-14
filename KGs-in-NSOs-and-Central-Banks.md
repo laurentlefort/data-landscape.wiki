@@ -35,11 +35,9 @@ via Convegno Nazionale CINI sull'Intelligenza Artificiale https://www.ital-ia202
 
 ### KGs at Banca d'Italia 
 
-2023 Reasoning over Financial Scenarios with the Vadalog System
-https://openproceedings.org/2023/conf/edbt/3-paper-154.pdf 
-
-2022 Comparing Reasoning Systems
-https://www.bankit.art/projects/comparing-reasoning-systems 
-
-2023 Model-Independent Design of Knowledge Graphs https://amw2023.org/talks/session3/Model-independent_design_of_KGs.pdf
+Banca d'Italia ART 
+* 2023 Reasoning over Financial Scenarios with the Vadalog System https://openproceedings.org/2023/conf/edbt/3-paper-154.pdf 
+* 2022 Comparing Reasoning Systems https://www.bankit.art/projects/comparing-reasoning-systems 
+* 2023 Model-Independent Design of Knowledge Graphs https://amw2023.org/talks/session3/Model-independent_design_of_KGs.pdf
+* 2021 Financial Data Exchange with Statistical Confidentiality A Reasoning-based Approach https://openproceedings.org/2021/conf/edbt/p142.pdf
 
