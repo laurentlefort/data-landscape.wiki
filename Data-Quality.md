@@ -60,6 +60,25 @@ For a historical perspective see [The Evolution of Data Quality: Understanding t
 
 2023 Data Pipeline Quality Influencing Factors, Root Causes of Data-related Issues, and Processing Problem Areas for Developers https://arxiv.org/pdf/2309.07067.pdf    
 
+## Data Quality Metrics
+
+[74] Richard Y.Wang and Diane M. Strong. 1996. Beyond accuracy: What data quality means to data consumers. Journal of Management Information Systems 12, 4 (1996), 5–33.
+http://mitiq.mit.edu/documents/publications/tdqmpub/14_beyond_accuracy.pdf
+
+JESIĻEVSKA, S., & ŠĶILTERE, D. (2019). Iterative data quality management system. Revista Romana de Economie, 49.
+http://revecon.ro/articles/2019-2/2019-2-4.pdf
+* The Data Quality Scale is based on the two-tier system of indicators on data quality assessment, which includes 13 data quality dimensions: data completeness, representativity, objectivity, quality of methodology, coherence, accessibility, accuracy of estimates, actuality, interpretability, statistical disclosure control, optimal use of resources, utility, informativeness and indicators for assessment of data quality dimensions (see Table 1).
+
+Jesiļevska, S. (2017). Data Quality Dimensions to Ensure Optimal Data Quality. Romanian Economic Journal, 20(63).
+http://www.rejournal.eu/sites/rejournal.versatech.ro/files/articole/2017-04-02/3443/6jesilevska.pdf
+* Hierarchy of data quality dimensions: comparison between statisticians and data users view
+
+Scannapieco, M., & Catarci, T. (2002). Data quality under a computer science perspective. Archivi & Computer, 2, 1-15.
+https://www.researchgate.net/profile/Tiziana-Catarci/publication/228597426_Data_quality_under_a_computer_science_perspective/links/0fcfd51169a156b61a000000/Data-quality-under-a-computer-science-perspective.pdf
+
+Heinrich, B., Hristova, D., Klier, M., Schiller, A., & Szubartowicz, M. (2018). Requirements for data quality metrics. Journal of Data and Information Quality (JDIQ), 9(2), 1-32.
+https://epub.uni-regensburg.de/36889/1/Requirements%20for%20Data%20Quality%20Metrics.pdf
+
 ## Data quality for the integration of admin data sources 
 
 ### Unit error theory
