@@ -74,8 +74,15 @@ Allen, B. P., Ilievski, F., & Joshi, S. (2023). Identifying and Consolidating Kn
 
 Wang, X., Chen, L., Ban, T., Usman, M., Guan, Y., Liu, S., ... & Chen, H. (2021). Knowledge graph quality control: A survey. Fundamental Research, 1(5), 607-626. https://www.sciencedirect.com/science/article/pii/S2667325821001655 
 
+Wang, X., Ban, T., Chen, L., Usman, M., Wu, T., Chen, Q., & Chen, H. (2023). A distribution-based representation of Knowledge Quality. Knowledge-Based Systems, 281, 111054. https://www.sciencedirect.com/science/article/abs/pii/S0950705123008043 _Paywalled_
+
 Xue, B., & Zou, L. (2022). Knowledge graph quality management: a comprehensive survey. IEEE Transactions on Knowledge and Data Engineering.
 https://ieeexplore.ieee.org/abstract/document/9709663
+
+Zheng, X., Dasgupta, S., & Gupta, A. (2023, August). P2kg: declarative construction and quality evaluation of knowledge graph from polystores. In European Conference on Advances in Databases and Information Systems (pp. 427-439). Cham: Springer Nature Switzerland.
+https://escholarship.org/content/qt30h5c8jj/qt30h5c8jj.pdf
+
+
 
 ### Communities of Practice
  
