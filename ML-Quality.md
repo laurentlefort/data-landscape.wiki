@@ -85,29 +85,23 @@ UNECE HLG-MOS Machine Learning for Official Statistics by UNECE and other Modern
 
 2021 ESSnet Smart Surveys Development of a conceptual framework, reference architecture and technical specifications for theEuropean platform for Trusted Smart Surveys Deliverable 3.1 Report on the Preliminary Framework
 
-
 2021 van der Loo Computing in the statistical office https://content.iospress.com/articles/statistical-journal-of-the-iaos/sji210862
 
 Designing Knowledge Sharing System for Statistical Activities in BPS-Statistics Indonesia https://www.mdpi.com/2306-5729/6/5/48 Not quite ML (more like the ONS one I sent to Erika)
 
 2022 GSBPM Implementation Experience from the IMF https://unece.org/sites/default/files/2022-07/MWW2022_Presentation_IMF_Marini.pdf See last slide How big data is changing the GSBPM
 
-Transparency in Statistical Information for the National Center for Science and Engineering Statistics and All Federal Statistical Agencies National Academies of Sciences, Engineering, and Medicine. 2022. https://doi.org/10.17226/26360  To check!
+Transparency in Statistical Information for the National Center for Science and Engineering Statistics and All Federal Statistical Agencies National Academies of Sciences, Engineering, and Medicine. 2022. https://doi.org/10.17226/26360  
 
-
-2020 BEYOND ECONOMETRICS A ROADMAP TOWARDS FINANCIAL MACHINE LEARNING  https://www.zbw.eu/econis-archiv/handle/11159/399004 See table at the end of the paper
+2020 BEYOND ECONOMETRICS A ROADMAP TOWARDS FINANCIAL MACHINE LEARNING  https://www.zbw.eu/econis-archiv/handle/11159/399004 _See table at the end of the paper_
 
 
 
 ### Explainability 
 
 Li, Z., Zhu, Y., & van Leeuwen, M. (2022). A survey on explainable anomaly detection. https://arxiv.org/pdf/2210.06959.pdf
-
-Fig. 2. XAD taxonomy based on six criteria (colored text boxes). Most existing XAD methods fall into one category for each of the six criteria.
-
-* via Burkart, N., & Huber, M. F. (2021). A survey on the explainability of supervised machine learning. Journal of Artificial Intelligence Research, 70, 245-317.
-
-https://www.researchgate.net/profile/Marco-Huber/publication/345971128_A_Survey_on_the_Explainability_of_Supervised_Machine_Learning/
+* Fig. 2. XAD taxonomy based on six criteria (colored text boxes). Most existing XAD methods fall into one category for each of the six criteria.
+* via Burkart, N., & Huber, M. F. (2021). A survey on the explainability of supervised machine learning. Journal of Artificial Intelligence Research, 70, 245-317. https://www.researchgate.net/profile/Marco-Huber/publication/345971128_A_Survey_on_the_Explainability_of_Supervised_Machine_Learning/
 
 
 ### Multi-analyst studies
