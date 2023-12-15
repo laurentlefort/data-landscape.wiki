@@ -14,6 +14,8 @@ Wang, X., Chen, L., Ban, T., Usman, M., Guan, Y., Liu, S., ... & Chen, H. (2021)
 Wang, X., Ban, T., Chen, L., Usman, M., Wu, T., Chen, Q., & Chen, H. (2023). A distribution-based representation of Knowledge Quality. Knowledge-Based Systems, 281, 111054. https://www.sciencedirect.com/science/article/abs/pii/S0950705123008043 _Paywalled_ 
 * links to references https://ouci.dntb.gov.ua/en/works/4NwDb6Ol/
 
+Chen, H., Cao, G., Chen, J., & Ding, J. (2019). A practical framework for evaluating the quality of knowledge graph. In Knowledge Graph and Semantic Computing: Knowledge Computing and Language Understanding: 4th China Conference, CCKS 2019, Hangzhou, China, August 24–27, 2019, Revised Selected Papers 4 (pp. 111-122). https://www.researchgate.net/publication/338361155_A_Practical_Framework_for_Evaluating_the_Quality_of_Knowledge_Graph
+
 Xue, B., & Zou, L. (2022). Knowledge graph quality management: a comprehensive survey. IEEE Transactions on Knowledge and Data Engineering.
 https://ieeexplore.ieee.org/abstract/document/9709663
 
