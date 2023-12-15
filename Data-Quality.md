@@ -4,6 +4,9 @@ For a historical perspective see [The Evolution of Data Quality: Understanding t
 
 2000 What Is Data Quality A Distillation of Experience https://dsbb.imf.org/content/pdfs/paper.pdf
 
+2003 Managing data quality in a statistical agency. https://www150.statcan.gc.ca/n1/en/pub/12-001-x/1999002/article/4877-eng.pdf?st=AR1goKlI 12 pages 214 cites
+
+
 2008 A methodological process for assessing variables coming from administrative sources. An application to the Tax Authority Source https://www.researchgate.net/publication/237723346_A_methodological_process_for_assessing_variables_coming_from_administrative_sources_An_application_to_the_Tax_Authority_Source_Sector_Studies
 
 2011 Overall Assessment of the Quality of Administrative Data Sources https://d1wqtxts1xzle7.cloudfront.net/32828775/ISI2011_Posterpaper-libre.pdf
