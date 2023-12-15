@@ -43,22 +43,11 @@ Casanovas, Pompeu, Hashmi, Mustafa, Barnes, Jeffrey, de Koker, Louis, Ho-Pun Lam
 
 2023 Royal Statistics Society From privacy to partnership The role of privacy enhancing technologies in data governance and collaborative analysis https://royalsociety.org/-/media/policy/projects/privacy-enhancing-technologies/From-Privacy-to-Partnership.pdf
 
-
 Eltinge, J. L. (2023). Re-Reading Deming’s 14 Points in the Era of Data Science: 14 Questions for Vibrant Management of Statistical Information Systems. CHANCE, 36(2), 14-22.
 https://chance.amstat.org/2023/04/demings-14-points/
 
 Eltinge, J. L. (2022). Disclosure protection in the context of statistical agency operations: Data quality and related constraints. Harvard Data Science Review.
 https://assets.pubpub.org/zrq6f0lo/1cfad278-f2b1-4e60-9395-fe0e39c91e22.pdf
-
-Brackstone, G. (2003). Managing data quality in a statistical agency.
-https://www150.statcan.gc.ca/n1/en/pub/12-001-x/1999002/article/4877-eng.pdf?st=AR1goKlI 12 pages 214 cites
-
-2022 ICT in Business and the Public Sector The contribution of organizational structure components whilst implementing a disruptive technology within a central governmental context
-https://theses.liacs.nl/pdf/2021-2022-MulderHidde.pdf
-
-2021 Overcoming the Valley of Death in a Service Organisation: Designing Innovation  Implementation. https://doi.org/10.4233/uuid:76bd48f2-9a5e-4b59-9631-6e34fede8c82https://doi.org/10.4233/uuid:76bd48f2-9a5e-4b59-9631-6e34fede8c82
-
-Antons, D., & Piller, F. T. (2015). [Opening the black box of “not invented here”: Attitudes, decision biases, and behavioral consequences](https://www.researchgate.net/profile/Frank-Piller/publication/280237888_Opening_the_Black_Box_of_Not_Invented_Here_Attitudes_Decision_Biases_and_Behavioral_Consequences/links/55aea5af08aed614b09a75da/Opening-the-Black-Box-of-Not-Invented-Here-Attitudes-Decision-Biases-and-Behavioral-Consequences.pdf). Academy of Management Perspectives, 29(2), 193-217. 
 
 ### Ethics in Central Banks
 
