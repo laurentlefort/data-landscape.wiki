@@ -26,7 +26,7 @@ and beyond
 * [Service Innovation in Gov](https://github.com/laurentlefort/data-landscape/wiki/Service-Innovation-in-Gov)
 * [Kinship relations](https://github.com/laurentlefort/data-landscape/wiki/Kinship-relations)
 
-Also added KG technologies pages
+Also added KG pages
 * [(Knowledge) Graph libraries](https://github.com/laurentlefort/data-landscape/wiki/(Knowledge)-Graph-libraries)
 * [KG use cases](https://github.com/laurentlefort/data-landscape/wiki/KG-use-cases)
 * [KG Reasoning](https://github.com/laurentlefort/data-landscape/wiki/KG-Reasoning)
