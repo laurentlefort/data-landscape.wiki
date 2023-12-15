@@ -9,10 +9,12 @@ A page about what's happening in other National Statistical Offices (NSOs)
 * [Linked Geospatial Data in NSOs ](https://github.com/laurentlefort/data-landscape/wiki/Linked-Geospatial-Data-in-NSOs)
 * [Official and experimental statistics](https://github.com/laurentlefort/data-landscape/wiki/Official-and-experimental-statistics)
 * [Repositories](https://github.com/laurentlefort/data-landscape/wiki/Repositories) superseded by [NSOs on Github](https://github.com/laurentlefort/git_training/blob/main/Challenge1.md)
-* [Data Quality](https://github.com/laurentlefort/data-landscape/wiki/Data-Quality)
+
 
 and beyond 
 
+* [Data Quality](https://github.com/laurentlefort/data-landscape/wiki/Data-Quality)
+* [Data Ethics](https://github.com/laurentlefort/data-landscape/wiki/Data-Ethics)
 * [AI Landscape](https://github.com/laurentlefort/data-landscape/wiki/AI-Landscape)
 * [ML Quality](https://github.com/laurentlefort/data-landscape/wiki/ML-Quality)
 * [AIS Data Landscape](https://github.com/laurentlefort/data-landscape/wiki/AIS-Data-Landscape)
@@ -23,7 +25,6 @@ and beyond
 * [Secure Data Access Centers](https://github.com/laurentlefort/data-landscape/wiki/Secure-Data-Access-Centers)
 * [Service Innovation in Gov](https://github.com/laurentlefort/data-landscape/wiki/Service-Innovation-in-Gov)
 * [Kinship relations](https://github.com/laurentlefort/data-landscape/wiki/Kinship-relations)
-* [Data Ethics](https://github.com/laurentlefort/data-landscape/wiki/Data-Ethics)
 
 Also added KG technologies pages
 * [(Knowledge) Graph libraries](https://github.com/laurentlefort/data-landscape/wiki/(Knowledge)-Graph-libraries)
