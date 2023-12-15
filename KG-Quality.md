@@ -32,3 +32,8 @@ https://arxiv.org/pdf/2210.03353.pdf
 Harald Sack Social and technical biases in Knowledge Graphs https://www.fiz-karlsruhe.de/sites/default/files/FIZ/Dokumente/Forschung/ISE/Publications/Invited%20Talks/Social-and-Technical-Biases-in-Knowledge%20Graphs-Dagstuhl2022.pdf
 
 Mohammadkhani, A. (2023). Development of an Analysis Process to Assess the Quality of Research Knowledge Graphs (Master's thesis, Hannover: Gottfried Wilhelm Leibniz Universität). https://www.repo.uni-hannover.de/bitstream/handle/123456789/13685/Development_of_an_Analysis_Process_to_Assess_the_Quality_of_Research_Knowledge_Graphs.pdf?sequence=3&isAllowed=y 
+
+Senaratne, A. (2023, April). SEKA: Seeking Knowledge Graph Anomalies. In Companion Proceedings of the ACM Web Conference 2023 (pp. 568-572).
+https://dl.acm.org/doi/pdf/10.1145/3543873.3587536
+
+
