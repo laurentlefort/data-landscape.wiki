@@ -19,6 +19,7 @@ and beyond
 * [ML Quality](https://github.com/laurentlefort/data-landscape/wiki/ML-Quality)
 * [AIS Data Landscape](https://github.com/laurentlefort/data-landscape/wiki/AIS-Data-Landscape)
 * [Analytics 4.0](https://github.com/laurentlefort/data-landscape/wiki/Analytics-4.0)
+* [Data Science (academy)](https://github.com/laurentlefort/data-landscape/wiki/Data-Science-(academy))
 * [Data Science and Governance skills](https://github.com/laurentlefort/data-landscape/wiki/Data-Science-and-Governance-skills)
 * [Data Science centers and institutes](https://github.com/laurentlefort/data-landscape/wiki/Data-Science-centers-and-institutes)
 * [Linked Agricultural Data](https://github.com/laurentlefort/data-landscape/wiki/Linked-Agricultural-Data)
